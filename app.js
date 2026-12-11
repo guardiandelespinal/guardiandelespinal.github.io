@@ -69,7 +69,43 @@ function sourceLinks(p) {
 }
 
 // Contenido específico de las fichas rápidas.
-const quickDetails = {
+const quickDetails = {'mistol': {
+    hero: 'mistol-arbol.jpg',
+    heroAlt: 'Rama de mistol con frutos',
+    photos: [
+      {
+        image: 'mistol-ramas-hojas.jpg',
+        alt: 'Ramas y hojas del mistol',
+        title: 'Hojas',
+        description: 'Hojas simples, alternas y ovaladas, con tres nervaduras principales visibles.'
+      },
+      {
+        image: '',
+        alt: 'Flores del mistol',
+        title: 'Flores',
+        description: 'Pequeñas, amarillo-verdosas y agrupadas. Aparecen principalmente en primavera.'
+      },
+      {
+        image: 'mistol-arbol.jpg',
+        alt: 'Frutos del mistol en distintas etapas de maduración',
+        title: 'Frutos',
+        description: 'Frutos carnosos y redondeados, de color rojizo a pardo oscuro al madurar.'
+      },
+      {
+        image: '',
+        alt: 'Tronco y corteza del mistol',
+        title: 'Tronco y ramas',
+        description: 'Árbol de copa amplia, con ramas generalmente espinosas.'
+      }
+    ],
+    extra: {
+      image: 'Algarroba_y_mistol.jpg',
+      alt: 'Frutos de mistol junto a vainas de algarrobo',
+      title: 'Dos frutos de nuestros bosques nativos',
+      description: 'Observá la diferencia entre los frutos rojizos del mistol y las vainas alargadas del algarrobo.'
+    },
+    didYouKnow: 'El mistol forma parte de los bosques del Gran Chaco. Sus frutos dulces son aprovechados tradicionalmente por las comunidades y sirven de alimento a la fauna silvestre.'
+  },
   'algarrobo-blanco': {
     hero: 'algarrobo-arbol.jpg',
     heroAlt: 'Árbol de algarrobo blanco',
@@ -317,7 +353,22 @@ function renderDetail(p) {
       <div class="challenge-columns"><article><h4>Primaria · Observar</h4><p>${esc(p.challengePrimary)}</p></article><article><h4>Secundaria · Investigar</h4><p>${esc(p.challengeSecondary)}</p></article></div>
     </section>
     <section class="detail-section sources"><h3>Fuentes para ampliar</h3>${sourceLinks(p)}<p class="editorial-note">La ficha está en desarrollo. Los campos marcados como pendientes se completarán cuando se incorporen referencias específicas y verificables.</p></section>
-  ${p.id === 'algarrobo-blanco' ? `
+ 
+   ${p.id === 'mistol' ? `
+    <section class="detail-section">
+      <h3>Créditos fotográficos</h3>
+      <ul class="source-list">
+        <li>Rama con frutos: Étienne Lacroix-Carignan — <a href="https://commons.wikimedia.org/wiki/File:Sarcomphalus_mistol.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> — CC0 1.0.</li>
+        <li>Ramas y hojas: TraviataTheiler — <a href="https://commons.wikimedia.org/wiki/File:Ejemplar_de_Mistol_observado_en_el_Parque_Nacional_Copo.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> — CC BY-SA 4.0.</li>
+        <li>Frutos de algarrobo y mistol: Eldani123 — <a href="https://commons.wikimedia.org/wiki/File:Algarroba_y_mistol.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> — CC BY-SA 4.0.</li>
+      </ul>
+      <p class="editorial-note">
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">Consultar licencia CC BY-SA 4.0</a> ·
+        <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">Consultar CC0 1.0</a>.
+      </p>
+    </section>
+    ` : ''} ${p.id === 'algarrobo-blanco' ? `
+    
     <section class="detail-section">
       <h3>Créditos fotográficos</h3>
       <ul class="source-list">
