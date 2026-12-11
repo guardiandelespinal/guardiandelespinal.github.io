@@ -259,5 +259,37 @@ const plants = [
       ['Sistema de Información de Biodiversidad - Administración de Parques Nacionales', 'https://sib.gob.ar/'],
       ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
     ]
+ },
+  {
+    id: 'algarrobo-chileno',
+    common: 'Algarrobo chileno',
+    scientific: 'Neltuma chilensis (sin. Prosopis chilensis)',
+    type: 'Árbol',
+
+    region: 'Especie nativa de Argentina y otros países de América del Sur, presente en Córdoba y adaptada a ambientes áridos y semiáridos. Su presencia dentro de la Reserva Chocancharava requiere confirmación local.',
+
+    description: 'Árbol de copa amplia, con ramas flexuosas que pueden presentar espinas. Sus hojas son compuestas y bipinnadas, con foliolos alargados, estrechos y relativamente separados entre sí. Esta característica ayuda a distinguirlo del algarrobo blanco y del negro.',
+
+    flower: 'Flores pequeñas de color amarillo verdoso, agrupadas en inflorescencias alargadas. Florece principalmente durante la primavera.',
+
+    fruit: 'Vainas alargadas, aplanadas, rectas o curvadas, de color amarillento al madurar. Contienen semillas rodeadas de una pulpa dulce.',
+
+    uses: 'Sus frutos han sido utilizados tradicionalmente para elaborar harina, bebidas y otros alimentos. También se ha aprovechado su madera y su capacidad para proporcionar sombra.',
+
+    culture: 'A pesar de su nombre común, el algarrobo chileno también es nativo de Argentina. Forma parte del patrimonio natural y cultural de las comunidades que habitan ambientes secos de América del Sur.',
+
+    ecology: 'Está adaptado a condiciones de escasez de agua. Proporciona refugio, sombra y alimento a la fauna. Sus flores ofrecen recursos a los insectos polinizadores y sus raíces pueden asociarse con bacterias fijadoras de nitrógeno.',
+
+    didYouKnow: 'Los foliolos del algarrobo chileno suelen ser más largos y estar más separados que los del algarrobo negro. Sin embargo, la existencia de híbridos naturales hace necesario observar varias características para identificarlo.',
+
+    challengePrimary: 'Compará las hojas del algarrobo chileno, blanco y negro. Dibujá sus foliolos y observá las diferencias de tamaño y separación.',
+
+    challengeSecondary: 'Investigá las adaptaciones del algarrobo chileno a los ambientes secos y explicá por qué la hibridación natural puede dificultar la identificación de los algarrobos.',
+
+    sources: [
+      ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
+      ['Sistema de Información de Biodiversidad - Administración de Parques Nacionales', 'https://sib.gob.ar/'],
+      ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
+    ]
   }
-  ];
+];
