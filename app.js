@@ -69,7 +69,38 @@ function sourceLinks(p) {
 }
 
 // Contenido específico de las fichas rápidas.
-const quickDetails = {'peperina': {
+const quickDetails = {'tabaquillo': {
+    hero: 'tabaquillo-arbol.jpg',
+    heroAlt: 'Ejemplar de tabaquillo en las sierras de Córdoba',
+    photos: [
+      {
+        image: 'tabaquillo-hojas.jpg',
+        alt: 'Hojas compuestas del tabaquillo',
+        title: 'Hojas',
+        description: 'Compuestas, con tres a cinco folíolos de bordes dentados.'
+      },
+      {
+        image: '',
+        alt: 'Flores del tabaquillo',
+        title: 'Flores',
+        description: 'Pequeñas, verdosas y poco llamativas, agrupadas en racimos.'
+      },
+      {
+        image: '',
+        alt: 'Frutos del tabaquillo',
+        title: 'Frutos',
+        description: 'Pequeños, secos, con alas y una sola semilla.'
+      },
+      {
+        image: 'tabaquillo-corteza.jpg',
+        alt: 'Corteza del tabaquillo',
+        title: 'Tronco y corteza',
+        description: 'Corteza rojiza que se desprende en numerosas capas delgadas, semejantes al papel.'
+      }
+    ],
+    didYouKnow: 'Los bosques de tabaquillo ayudan a proteger el suelo de la erosión, favorecen la infiltración del agua y ofrecen refugio a la fauna silvestre. Los incendios y el sobrepastoreo dificultan su regeneración. Proteger estos bosques es también cuidar el agua de nuestras sierras.'
+  },
+  'peperina': {
     hero: 'peperina-planta.jpg',
     heroAlt: 'Planta de peperina (Minthostachys verticillata)',
     photos: [
@@ -385,6 +416,21 @@ function renderDetail(p) {
       <div class="challenge-columns"><article><h4>Primaria · Observar</h4><p>${esc(p.challengePrimary)}</p></article><article><h4>Secundaria · Investigar</h4><p>${esc(p.challengeSecondary)}</p></article></div>
     </section>
     <section class="detail-section sources"><h3>Fuentes para ampliar</h3>${sourceLinks(p)}<p class="editorial-note">La ficha está en desarrollo. Los campos marcados como pendientes se completarán cuando se incorporen referencias específicas y verificables.</p></section>
+  ${p.id === 'tabaquillo' ? `
+    <section class="detail-section">
+      <h3>Créditos fotográficos</h3>
+      <ul class="source-list">
+        <li>Ejemplar joven en Pampa de Achala, Córdoba: Arianza1 — <a href="https://commons.wikimedia.org/wiki/File:Tabaquillo_(Polylepis_australis),_Pampa_de_Achala,_Córdoba,_Argentina.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> — CC BY 3.0.</li>
+        <li>Hojas: Cyril Thomas (Cyrillic) — <a href="https://commons.wikimedia.org/wiki/File:Polylepis_australis_leaves_at_Dundee_Botanic_Garden.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> — CC BY-SA 3.0.</li>
+        <li>Tronco y corteza: Cyril Thomas (Cyrillic) — <a href="https://commons.wikimedia.org/wiki/File:Polylepis_australis_trunk_at_Dundee_Botanic_Garden.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> — CC BY-SA 3.0.</li>
+      </ul>
+      <p class="editorial-note">Las fotografías de hojas y corteza corresponden a ejemplares cultivados en el Jardín Botánico de Dundee, Escocia.</p>
+      <p class="editorial-note">
+        <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer">Consultar licencia CC BY 3.0</a> ·
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">Consultar licencia CC BY-SA 3.0</a>.
+      </p>
+    </section>
+    ` : ''}
   ${p.id === 'peperina' ? `
     <section class="detail-section">
       <h3>Créditos fotográficos</h3>
