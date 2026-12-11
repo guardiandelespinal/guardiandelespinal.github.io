@@ -10,6 +10,7 @@ const byId = id => plants.find(p => p.id === id);
 
 // Fotografías publicadas en la raíz del repositorio.
 const plantPhotos = {
+   'algarrobo-negro': 'algarrobo-negro-arbol.jpg',
    'cucharero': 'cucharero-planta.jpg',
    'piquillin': 'piquillin-planta.jpg',
   'pasionaria': 'pasionaria-planta.jpg',
@@ -74,7 +75,7 @@ function sourceLinks(p) {
 // Contenido específico de las fichas rápidas.
 const quickDetails = {
   'algarrobo-negro': {
-    hero: '',
+    hero: 'algarrobo-negro-arbol.jpg',
     heroAlt: 'Algarrobo negro (Neltuma nigra)',
     photos: [
       {
