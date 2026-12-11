@@ -69,7 +69,39 @@ function sourceLinks(p) {
 }
 
 // Contenido específico de las fichas rápidas.
-const quickDetails = {'mistol': {
+const quickDetails = {'peperina': {
+    hero: 'peperina-planta.jpg',
+    heroAlt: 'Planta de peperina (Minthostachys verticillata)',
+    photos: [
+      {
+        image: '',
+        alt: 'Hojas de peperina',
+        title: 'Hojas',
+        description: 'Simples, opuestas, ovaladas, con bordes dentados y un aroma característico.'
+      },
+      {
+        image: '',
+        alt: 'Flores de peperina',
+        title: 'Flores',
+        description: 'Pequeñas, blanquecinas y agrupadas. Florece principalmente durante el verano.'
+      },
+      {
+        image: '',
+        alt: 'Tallos de peperina',
+        title: 'Tallos',
+        description: 'Ramificados y de sección cuadrangular, característica de la familia Lamiaceae.'
+      },
+      {
+        image: '',
+        alt: 'Frutos y semillas de peperina',
+        title: 'Frutos y semillas',
+        description: 'Frutos secos que se dividen en pequeñas unidades, cada una con una semilla.'
+      }
+    ],
+    didYouKnow: 'La peperina es una de las plantas aromáticas más representativas de Córdoba. Se utiliza tradicionalmente en infusiones y para aromatizar el mate. La recolección excesiva puede afectar sus poblaciones silvestres. Conservarla también es proteger nuestra identidad serrana.'
+  },
+
+  'mistol': {
     hero: 'mistol-arbol.jpg',
     heroAlt: 'Rama de mistol con frutos',
     photos: [
@@ -353,7 +385,17 @@ function renderDetail(p) {
       <div class="challenge-columns"><article><h4>Primaria · Observar</h4><p>${esc(p.challengePrimary)}</p></article><article><h4>Secundaria · Investigar</h4><p>${esc(p.challengeSecondary)}</p></article></div>
     </section>
     <section class="detail-section sources"><h3>Fuentes para ampliar</h3>${sourceLinks(p)}<p class="editorial-note">La ficha está en desarrollo. Los campos marcados como pendientes se completarán cuando se incorporen referencias específicas y verificables.</p></section>
- 
+  ${p.id === 'peperina' ? `
+    <section class="detail-section">
+      <h3>Créditos fotográficos</h3>
+      <ul class="source-list">
+        <li>Planta joven de peperina: Jorssa — <a href="https://commons.wikimedia.org/wiki/File:Planta_peperina.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> — CC BY-SA 3.0.</li>
+      </ul>
+      <p class="editorial-note">
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">Consultar licencia CC BY-SA 3.0</a>.
+      </p>
+    </section>
+    ` : ''}
    ${p.id === 'mistol' ? `
     <section class="detail-section">
       <h3>Créditos fotográficos</h3>
