@@ -10,6 +10,7 @@ const byId = id => plants.find(p => p.id === id);
 
 // Fotografías publicadas en la raíz del repositorio.
 const plantPhotos = {
+   'cucharero': 'cucharero-planta.jpg',
    'piquillin': 'piquillin-planta.jpg',
   'pasionaria': 'pasionaria-planta.jpg',
   'algarrobo-blanco': 'Neltuma_alba.jpg',
@@ -71,7 +72,38 @@ function sourceLinks(p) {
 }
 
 // Contenido específico de las fichas rápidas.
-const quickDetails = {'piquillin': {
+const quickDetails = { 'cucharero': {
+    hero: 'cucharero-planta.jpg',
+    heroAlt: 'Cucharero (Porlieria microphylla)',
+    photos: [
+      {
+        image: 'cucharero-hojas.jpg',
+        alt: 'Hojas del cucharero',
+        title: 'Hojas',
+        description: 'Compuestas, con pequeños folíolos dispuestos en pares.'
+      },
+      {
+        image: '',
+        alt: 'Flores del cucharero',
+        title: 'Flores',
+        description: 'Pequeñas, de tonalidades violáceas.'
+      },
+      {
+        image: 'cucharero-frutos.jpg',
+        alt: 'Frutos del cucharero',
+        title: 'Frutos',
+        description: 'Cápsulas que contienen las semillas de la planta.'
+      },
+      {
+        image: '',
+        alt: 'Ramas del cucharero',
+        title: 'Ramas',
+        description: 'Leñosas, rígidas y muy ramificadas.'
+      }
+    ],
+    didYouKnow: 'El nombre popular cucharero se relaciona con el uso tradicional de su madera dura para fabricar cucharas y otros pequeños utensilios. Es parte del patrimonio natural y cultural de nuestra región.'
+  },
+   'piquillin': {
     hero: 'piquillin-planta.jpg',
     heroAlt: 'Piquillín (Condalia microphylla)',
     photos: [
