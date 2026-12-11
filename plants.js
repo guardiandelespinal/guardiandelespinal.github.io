@@ -147,11 +147,11 @@ const plants = [
   },
   {
     id: 'tala',
-  common: 'Tala',
-  scientific: 'Celtis ehrenbergiana',
+  common: 'Tala común',
+  scientific: 'Celtis tala',
   type: 'Árbol',
   region: 'Nativo de ambientes del Espinal, Chaco y bosques serranos de Córdoba.',
-  description: 'Árbol caducifolio que puede alcanzar entre 5 y 12 metros de altura. Su tronco y sus ramas suelen presentar formas irregulares y zigzagueantes. Sus ramas poseen espinas rectas.',
+  description: 'Árbol caducifolio que puede alcanzar entre 5 y 12 metros de altura. Su tronco y sus ramas suelen presentar formas irregulares y zigzagueantes. Sus ramas poseen espinas rectas. En bibliografía anterior, esta especie fue incluida bajo el nombre Celtis ehrenbergiana. Revisiones taxonómicas argentinas reconocen a Celtis tala como una especie diferenciada.',
   flower: 'Flores pequeñas, poco llamativas, de color verdoso o amarillento. Aparecen principalmente en primavera.',
   fruit: 'Fruto carnoso tipo drupa, pequeño y de color anaranjado o amarillo al madurar. Es conocido popularmente como talita.',
   uses: 'Sus frutos maduros son comestibles. La madera se ha utilizado como leña y combustible. Los usos tradicionales deben documentarse indicando su procedencia.',
@@ -161,6 +161,7 @@ const plants = [
   challengePrimary: 'Buscá una hoja de tala caída y observá sus nervaduras y el borde aserrado. ¿Qué forma tiene?',
   challengeSecondary: '¿Cómo contribuyen los frutos y las ramas espinosas del tala a la supervivencia de las aves y otros animales del monte?',
   sources: [
+    ['Asmus y colaboradores (2018) - Revisión taxonómica de los talas', 'https://botanicaargentina.org.ar/wp-content/uploads/2018/12/13_asmus.pdf'],
     ['Flora de Entre Ríos - Fichas técnicas', 'https://aprender.entrerios.edu.ar/wp-content/uploads/2025/06/Flora-de-Entre-Rios_fichas-Tecnicas.pdf'],
     ['Flora nativa de la Cuenca Matanza Riachuelo - ACUMAR', 'https://www.acumar.gob.ar/wp-content/uploads/2016/12/Fichas-Flora-Nativa_1.pdf'],
     ['Contribución al conocimiento de flora y recursos de la Reserva Natural Laguna La Felipa, Córdoba', 'https://www.academia.edu/82019161/Contribuci%C3%B3n_al_conocimiento_de_flora_y_recursos_de_la_Reserva_Natural_de_Fauna_Laguna_La_Felipa_C%C3%B3rdoba_Argentina_']
