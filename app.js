@@ -77,7 +77,7 @@ const quickDetails = { 'cucharero': {
     heroAlt: 'Cucharero (Porlieria microphylla)',
     photos: [
       {
-        image: 'cucharero-hojas.jpg',
+        image: 'cucharero-hojas.JPG',
         alt: 'Hojas del cucharero',
         title: 'Hojas',
         description: 'Compuestas, con pequeños folíolos dispuestos en pares.'
@@ -89,7 +89,7 @@ const quickDetails = { 'cucharero': {
         description: 'Pequeñas, de tonalidades violáceas.'
       },
       {
-        image: 'cucharero-frutos.jpg',
+       image: 'cucharero-frutos.JPG',
         alt: 'Frutos del cucharero',
         title: 'Frutos',
         description: 'Cápsulas que contienen las semillas de la planta.'
