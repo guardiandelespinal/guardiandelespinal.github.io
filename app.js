@@ -821,6 +821,41 @@ function renderDetail(p) {
       </p>
     </section>
     ` : ''}
+${p.id === 'algarrobo-chileno' ? `
+  <section class="detail-section">
+    <h3>Créditos fotográficos</h3>
+
+    <ul class="source-list">
+      <li>
+        <strong>Fotografía principal:</strong>
+        Algarrobo Abuelo, Villa de Merlo, San Luis.
+        Daniel Scaramella (2006).
+        <a href="https://commons.wikimedia.org/wiki/File:El_algarrobo_abuelo.jpg"
+           target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+           target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.
+      </li>
+
+      <li>
+        <strong>Frutos maduros:</strong>
+        Dick Culbert (2009).
+        Fotografía tomada en Argentina.
+        <a href="https://commons.wikimedia.org/wiki/File:Prosopis_chilensis,_pods_(8634261833).jpg"
+           target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+        <a href="https://creativecommons.org/licenses/by/2.0/"
+           target="_blank" rel="noopener noreferrer">CC BY 2.0</a>.
+      </li>
+    </ul>
+
+    <p class="editorial-note">
+      Fotografías de referencia botánica.
+      Las imágenes pueden visualizarse recortadas
+      para adaptarse al diseño del herbario.
+      No corresponden necesariamente a ejemplares
+      de la Reserva Chocancharava.
+    </p>
+  </section>
+` : ''}
 ${p.id === 'algarrobo-negro' ? `
   <section class="detail-section">
     <h3>Créditos fotográficos</h3>
