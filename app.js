@@ -388,15 +388,53 @@ function renderQuickDetail(p) {
       <div style="min-height:175px;display:flex;align-items:center;justify-content:center;background:#edf1e7;color:#61745a;border-radius:8px;">
         Fotografía principal pendiente
       </div>
-    `}>
+    `}
 
     <section class="detail-section">
-      <h3>Aprendé a reconocerlo</h3>
+      <h3>Aprendé a reconocer esta especie</h3>
       <div class="quick-photo-grid">
         ${photosHTML}
       </div>
       ${extraHTML}
     </section>
+    ${p.id === 'algarrobo-blanco' ? `
+    <section class="detail-section">
+      <h3>No todos los algarrobos son iguales</h3>
+      <p>En Argentina existen distintas especies de algarrobos nativos. Aunque comparten muchas características, presentan diferencias en sus hojas, frutos y espinas.</p>
+
+      <div class="quick-photo-grid">
+
+        <article class="fact">
+          <h4>Algarrobo blanco</h4>
+          <p><em>Neltuma alba</em></p>
+          <p>Antes conocido como Prosopis alba.</p>
+          <p>Árbol de copa amplia, con vainas generalmente claras y de pulpa dulce.</p>
+        </article>
+
+        <article class="fact">
+          <h4>Algarrobo negro</h4>
+          <p><em>Neltuma nigra</em></p>
+          <p>Antes conocido como Prosopis nigra.</p>
+          <p>Presenta folíolos generalmente pequeños y vainas que pueden tener manchas oscuras.</p>
+        </article>
+
+        <article class="fact">
+          <h4>Algarrobo chileno</h4>
+          <p><em>Neltuma chilensis</em></p>
+          <p>Antes conocido como Prosopis chilensis.</p>
+          <p>Adaptado a ambientes áridos y semiáridos, con folíolos generalmente alargados y ramas que pueden presentar espinas desarrolladas.</p>
+        </article>
+
+      </div>
+
+      <p><strong>Para aprender y explorar:</strong> observá las hojas, las vainas, las espinas y la forma de la copa. ¿Qué semejanzas y diferencias encontrás?</p>
+
+      <p class="editorial-note">Los algarrobos pueden hibridarse naturalmente. Para identificarlos correctamente es necesario observar varias características botánicas.</p>
+
+      <p class="editorial-note">La presencia local de cada especie deberá confirmarse mediante registros de campo.</p>
+
+    </section>
+    ` : ''}
  ${p.id === 'tala' ? `
     <section class="detail-section">
       <h3>No todos los talas son iguales</h3>
