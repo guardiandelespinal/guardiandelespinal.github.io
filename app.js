@@ -655,6 +655,29 @@ function renderDetail(p) {
     </section>
     ` : ''}
 
+${p.id === 'piquillin' ? `
+  <section>
+    <h3>Créditos fotográficos</h3>
+    <ul>
+      <li>Fotografía principal: Fernando Lopez Anido.
+        <a href="https://commons.wikimedia.org/wiki/File:Condalia_microphylla_01.jpg" target="_blank">Wikimedia Commons</a>.
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.
+      </li>
+      <li>Hojas y frutos inmaduros: Abestrobi.
+        <a href="https://commons.wikimedia.org/wiki/File:Condalia_microphylla1.jpg" target="_blank">Wikimedia Commons</a>.
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank">CC BY-SA 3.0</a>.
+      </li>
+      <li>Flores: Especies-mendoza-23.
+        <a href="https://commons.wikimedia.org/wiki/File:Condalia_microphylla.jpg" target="_blank">Wikimedia Commons</a>.
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.
+      </li>
+      <li>Frutos maduros: Fernando Lopez Anido.
+        <a href="https://commons.wikimedia.org/wiki/File:Condalia_microphylla_03.jpg" target="_blank">Wikimedia Commons</a>.
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.
+      </li>
+    </ul>
+  </section>
+` : ''}
   ${p.id === 'tabaquillo' ? `
     <section class="detail-section">
       <h3>Créditos fotográficos</h3>
