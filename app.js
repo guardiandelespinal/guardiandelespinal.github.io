@@ -80,13 +80,13 @@ const quickDetails = {
     heroAlt: 'Algarrobo chileno (Neltuma chilensis)',
     photos: [
       {
-        image: '',
+       image: 'algarrobo-chileno-hojas.jpg',
         alt: 'Hojas del algarrobo chileno',
         title: 'Hojas',
         description: 'Compuestas y bipinnadas, con foliolos largos, estrechos y separados entre sí.'
       },
       {
-        image: '',
+        image: 'algarrobo-chileno-flores.jpg',
         alt: 'Flores del algarrobo chileno',
         title: 'Flores',
         description: 'Pequeñas, de color amarillo verdoso, agrupadas en inflorescencias alargadas.'
@@ -98,7 +98,7 @@ const quickDetails = {
         description: 'Vainas alargadas, aplanadas, rectas o curvadas, amarillentas al madurar.'
       },
       {
-        image: '',
+        image: 'algarrobo-chileno-ramas.jpg',
         alt: 'Ramas y espinas del algarrobo chileno',
         title: 'Ramas y espinas',
         description: 'Ramas flexuosas que pueden presentar espinas largas y resistentes.'
