@@ -494,6 +494,39 @@ function renderQuickDetail(p) {
       </div>
       ${extraHTML}
     </section>
+    ${p.id === 'espinillo' ? `
+  <section class="detail-section">
+    <h3>Voces y saberes del Espinal</h3>
+
+    <article class="fact">
+      <div style="display:flex;align-items:center;gap:16px;margin-bottom:18px;">
+        <img src="lucas-piccinni.webp"
+             alt="Lucas Piccinni, guardaparque"
+             loading="lazy"
+             style="width:90px;height:90px;object-fit:cover;border-radius:50%;">
+        <div>
+          <strong>Lucas Piccinni</strong>
+          <p>Guardaparque</p>
+          <small>Colaborador de Guardianes del Espinal</small>
+        </div>
+      </div>
+
+      <h4>El espinillo: un árbol que abre camino a la vida</h4>
+
+      <p>El espinillo puede favorecer el crecimiento de otras plantas del monte nativo. Sus ramas ofrecen protección y sombra, y su presencia puede mejorar las condiciones del suelo.</p>
+
+      <p>También atrae aves que contribuyen a dispersar semillas.</p>
+
+      <p>Entre las especies que pueden beneficiarse de su presencia encontramos el tala, el algarrobo, el moradillo, el piquillín y el cucharero.</p>
+
+      <p>Proteger un espinillo no significa solamente conservar un árbol, sino también cuidar las oportunidades de vida que genera a su alrededor.</p>
+
+      <p><small>Adaptación educativa de las observaciones del guardaparque. Publicación autorizada.</small></p>
+
+      <p><strong>Para aprender y reflexionar:</strong> ¿Qué sucedería con las demás especies si desaparecieran los espinillos de nuestro monte?</p>
+    </article>
+  </section>
+` : ''}
     ${p.id === 'pasionaria' ? `
     <section class="detail-section">
       <h3>Una planta que da vida a las mariposas</h3>
