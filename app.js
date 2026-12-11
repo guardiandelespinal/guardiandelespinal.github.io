@@ -69,7 +69,39 @@ function sourceLinks(p) {
 }
 
 // Contenido específico de las fichas rápidas.
-const quickDetails = {'tabaquillo': {
+const quickDetails = {'tala': {
+    hero: '',
+    heroAlt: 'Tala común (Celtis tala)',
+    photos: [
+      {
+        image: '',
+        alt: 'Hojas del tala',
+        title: 'Hojas',
+        description: 'Simples, alternas, con tres nervaduras principales que nacen cerca de la base.'
+      },
+      {
+        image: '',
+        alt: 'Flores del tala',
+        title: 'Flores',
+        description: 'Pequeñas, verdosas y poco llamativas.'
+      },
+      {
+        image: '',
+        alt: 'Frutos del tala',
+        title: 'Frutos',
+        description: 'Pequeños, redondeados y carnosos, de color amarillo a anaranjado al madurar.'
+      },
+      {
+        image: '',
+        alt: 'Ramas y espinas del tala',
+        title: 'Ramas y espinas',
+        description: 'Ramas con espinas rectas y resistentes.'
+      }
+    ],
+    didYouKnow: 'El tala ofrece alimento y refugio a numerosas aves. Al consumir sus frutos, las aves dispersan sus semillas y favorecen la regeneración del bosque nativo.'
+  },
+
+  'tabaquillo': {
     hero: 'tabaquillo-arbol.jpg',
     heroAlt: 'Ejemplar de tabaquillo en las sierras de Córdoba',
     photos: [
@@ -347,10 +379,16 @@ function renderQuickDetail(p) {
       <p class="detail-scientific">${esc(p.scientific)}</p>
     </header>
 
-    <img class="detail-photo-image"
-      src="${q.hero}"
-      alt="${esc(q.heroAlt)}"
-      loading="lazy">
+    ${q.hero ? `
+      <img class="detail-photo-image"
+           src="${q.hero}"
+           alt="${esc(q.heroAlt)}"
+           loading="lazy">
+    ` : `
+      <div style="min-height:175px;display:flex;align-items:center;justify-content:center;background:#edf1e7;color:#61745a;border-radius:8px;">
+        Fotografía principal pendiente
+      </div>
+    `}>
 
     <section class="detail-section">
       <h3>Aprendé a reconocerlo</h3>
@@ -359,7 +397,43 @@ function renderQuickDetail(p) {
       </div>
       ${extraHTML}
     </section>
+ ${p.id === 'tala' ? `
+    <section class="detail-section">
+      <h3>No todos los talas son iguales</h3>
+      <p>El nombre popular tala se utiliza para distintas especies del género Celtis. Aunque se parecen, presentan diferencias en sus hojas, espinas y formas de crecimiento.</p>
 
+      <div class="quick-photo-grid">
+        <article class="fact">
+          <h4>Tala común</h4>
+          <p><em>Celtis tala</em></p>
+          <p>Árbol espinoso, característico de los bosques del Espinal.</p>
+        </article>
+
+        <article class="fact">
+          <h4>Tala pispa</h4>
+          <p><em>Celtis pallida</em></p>
+          <p>Generalmente arbustivo, muy ramificado y espinoso.</p>
+        </article>
+
+        <article class="fact">
+          <h4>Tala churqui</h4>
+          <p><em>Celtis chichape</em></p>
+          <p>Árbol o arbusto que puede confundirse con otros talas.</p>
+        </article>
+
+        <article class="fact">
+          <h4>Tala trepador</h4>
+          <p><em>Celtis iguanaea</em></p>
+          <p>Puede crecer apoyándose sobre otros árboles y arbustos.</p>
+        </article>
+      </div>
+
+      <p><strong>Para aprender y explorar:</strong> observá las hojas, las espinas, los frutos y la forma de crecimiento. ¿Qué diferencias encontrás entre estos talas?</p>
+
+      <p class="editorial-note">La presencia de estas especies en la Reserva Chocancharava está pendiente de confirmación local.</p>
+
+    </section>
+    ` : ''}
     <section class="did-you-know">
       <h3>🌿 ¿Sabías que...?</h3>
       <p>${esc(q.didYouKnow)}</p>
