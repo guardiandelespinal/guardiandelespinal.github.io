@@ -84,13 +84,13 @@ const quickDetails = {
         description: 'Compuestas y bipinnadas, con numerosos foliolos pequeños.'
       },
       {
-        image: '',
+       image: 'algarrobo-negro-flores.webp.jpg',
         alt: 'Flores del algarrobo negro',
         title: 'Flores',
         description: 'Pequeñas, de color amarillo verdoso, agrupadas en inflorescencias alargadas.'
       },
       {
-        image: '',
+       image: 'algarrobo-negro-frutos.jpg',
         alt: 'Frutos del algarrobo negro',
         title: 'Frutos',
         description: 'Vainas alargadas, frecuentemente con manchas violáceas u oscuras al madurar.'
