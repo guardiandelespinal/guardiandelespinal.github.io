@@ -10,6 +10,7 @@ const byId = id => plants.find(p => p.id === id);
 
 // Fotografías publicadas en la raíz del repositorio.
 const plantPhotos = {
+   'piquillin': 'piquillin-planta.jpg',
   'pasionaria': 'pasionaria-planta.jpg',
   'algarrobo-blanco': 'Neltuma_alba.jpg',
   'espinillo': 'espinillo-arbol.jpg',
@@ -70,7 +71,38 @@ function sourceLinks(p) {
 }
 
 // Contenido específico de las fichas rápidas.
-const quickDetails = {'pasionaria': {
+const quickDetails = {'piquillin': {
+    hero: 'piquillin-planta.jpg',
+    heroAlt: 'Piquillín (Condalia microphylla)',
+    photos: [
+      {
+        image: 'piquillin-hojas.jpg',
+        alt: 'Hojas del piquillín',
+        title: 'Hojas',
+        description: 'Pequeñas, simples y agrupadas sobre las ramas.'
+      },
+      {
+        image: 'piquillin-flores.jpg',
+        alt: 'Flores del piquillín',
+        title: 'Flores',
+        description: 'Diminutas, verdosas y poco llamativas.'
+      },
+      {
+        image: 'piquillin-frutos.jpg',
+        alt: 'Frutos del piquillín',
+        title: 'Frutos',
+        description: 'Pequeños y carnosos. Su color varía según el grado de maduración.'
+      },
+      {
+        image: '',
+        alt: 'Ramas y espinas del piquillín',
+        title: 'Ramas y espinas',
+        description: 'Ramas rígidas y espinosas que ofrecen refugio a pequeños animales.'
+      }
+    ],
+    didYouKnow: 'Los frutos del piquillín alimentan a numerosas aves, que contribuyen a dispersar sus semillas. También forman parte de los saberes alimentarios tradicionales de nuestra región.'
+  },
+  'pasionaria': {
     hero: 'pasionaria-planta.jpg',
     heroAlt: 'Pasionaria (Passiflora caerulea)',
     photos: [
