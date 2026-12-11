@@ -664,7 +664,7 @@ function renderQuickDetail(p) {
     </section>
     ` : ''}
 
-    ${p.id === 'algarrobo-blanco' ? `
+   ${['algarrobo-blanco', 'algarrobo-negro', 'algarrobo-chileno'].includes(p.id) ? `
     <section class="detail-section">
       <h3>No todos los algarrobos son iguales</h3>
       <p>En Argentina existen distintas especies de algarrobos nativos. Aunque comparten muchas características, presentan diferencias en sus hojas, frutos y espinas.</p>
@@ -693,7 +693,65 @@ function renderQuickDetail(p) {
         </article>
 
       </div>
+<h4>Comparación visual de los tres algarrobos</h4>
 
+${[
+  ['Árbol completo', 'Observá la forma de la copa y el porte de cada especie.', [
+    'algarrobo-arbol.jpg',
+    'algarrobo-negro-arbol.jpg',
+    'algarrobo-chileno-arbol.jpg'
+  ]],
+  ['Hojas', 'Compará el tamaño y la separación de los folíolos.', [
+    'algarrobo-hojas.jpg',
+    '',
+    'algarrobo-chileno-hojas.jpg'
+  ]],
+  ['Frutos', 'Observá la forma, el color y la curvatura de las vainas. Tené en cuenta su grado de maduración.', [
+    'algarrobo-frutos.jpg',
+    'algarrobo-negro-frutos.jpg',
+    'algarrobo-chileno-frutos.jpg'
+  ]],
+  ['Flores', 'Compará las inflorescencias de las tres especies.', [
+    'algarrobo-flores.jpg',
+    'algarrobo-negro-flores.webp.jpg',
+    'algarrobo-chileno-flores.jpg'
+  ]],
+  ['Ramas y espinas', 'Observá la disposición de las ramas y las características de las espinas.', [
+    'algarrobo-rama.jpg',
+    '',
+    'algarrobo-chileno-ramas.jpg'
+  ]]
+].map(([titulo, descripcion, imagenes]) => `
+  <h4>${titulo}</h4>
+  <p>${descripcion}</p>
+
+  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:24px;">
+
+    ${['Blanco', 'Negro', 'Chileno'].map((nombre, i) => `
+      <article class="fact" style="padding:8px;text-align:center;">
+        ${imagenes[i] ? `
+          <a href="${imagenes[i]}" target="_blank" rel="noopener noreferrer">
+            <img src="${imagenes[i]}"
+                 alt="${titulo} del algarrobo ${nombre.toLowerCase()}"
+                 loading="lazy"
+                 style="width:100%;aspect-ratio:4/3;object-fit:contain;border-radius:6px;">
+          </a>
+        ` : `
+          <div style="aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:#edf1e8;border-radius:6px;">
+            <small>Fotografía pendiente</small>
+          </div>
+        `}
+        <strong>Algarrobo ${nombre.toLowerCase()}</strong>
+      </article>
+    `).join('')}
+
+  </div>
+`).join('')}
+
+<p class="editorial-note">
+Las fotografías pueden ampliarse pulsando sobre ellas.
+Los créditos fotográficos se encuentran en las fichas botánicas de cada especie.
+</p>
       <p><strong>Para aprender y explorar:</strong> observá las hojas, las vainas, las espinas y la forma de la copa. ¿Qué semejanzas y diferencias encontrás?</p>
 
       <p class="editorial-note">Los algarrobos pueden hibridarse naturalmente. Para identificarlos correctamente es necesario observar varias características botánicas.</p>
