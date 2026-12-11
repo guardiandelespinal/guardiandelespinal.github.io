@@ -10,6 +10,7 @@ const byId = id => plants.find(p => p.id === id);
 
 // Fotografías publicadas en la raíz del repositorio.
 const plantPhotos = {
+   'algarrobo-chileno': 'algarrobo-chileno-arbol.jpg',
    'algarrobo-negro': 'algarrobo-negro-arbol.jpg',
    'cucharero': 'cucharero-planta.jpg',
    'piquillin': 'piquillin-planta.jpg',
@@ -75,7 +76,7 @@ function sourceLinks(p) {
 // Contenido específico de las fichas rápidas.
 const quickDetails = {
   'algarrobo-chileno': {
-    hero: '',
+    hero: 'algarrobo-chileno-arbol.jpg',
     heroAlt: 'Algarrobo chileno (Neltuma chilensis)',
     photos: [
       {
@@ -91,7 +92,7 @@ const quickDetails = {
         description: 'Pequeñas, de color amarillo verdoso, agrupadas en inflorescencias alargadas.'
       },
       {
-        image: '',
+       image: 'algarrobo-chileno-frutos.jpg',
         alt: 'Frutos del algarrobo chileno',
         title: 'Frutos',
         description: 'Vainas alargadas, aplanadas, rectas o curvadas, amarillentas al madurar.'
