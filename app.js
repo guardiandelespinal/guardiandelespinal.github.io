@@ -111,7 +111,7 @@ const quickDetails = {
     heroAlt: 'Algarrobo negro (Neltuma nigra)',
     photos: [
       {
-        image: '',
+        image: 'algarrobo-negro-hojas.jpg',
         alt: 'Hojas del algarrobo negro',
         title: 'Hojas',
         description: 'Compuestas y bipinnadas, con numerosos foliolos pequeños.'
@@ -703,7 +703,7 @@ ${[
   ]],
   ['Hojas', 'Compará el tamaño y la separación de los folíolos.', [
     'algarrobo-hojas.jpg',
-    '',
+    'algarrobo-negro-hojas.jpg',
     'algarrobo-chileno-hojas.jpg'
   ]],
   ['Frutos', 'Observá la forma, el color y la curvatura de las vainas. Tené en cuenta su grado de maduración.', [
@@ -937,6 +937,11 @@ ${p.id === 'algarrobo-negro' ? `
         <a href="https://commons.wikimedia.org/wiki/File:Prosopis_nigra.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
         <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.
       </li>
+      <li>Hojas: Andrés González (2012).
+  Flora Nativa de Uruguay. Soriano, Uruguay.
+  <a href="https://commons.wikimedia.org/wiki/File:Prosopis_nigra_var._nigra-_Soriano,_Palmar,_Bosque_parque_al_margen_del_Arroyo_Vera_6.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.
+</li>
       <li>Frutos inmaduros: Gonzalo Rivero (2009).
         <a href="https://commons.wikimedia.org/wiki/File:Algarrobo_fruto.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
         <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>.
