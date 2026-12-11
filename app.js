@@ -72,7 +72,39 @@ function sourceLinks(p) {
 }
 
 // Contenido específico de las fichas rápidas.
-const quickDetails = { 'cucharero': {
+const quickDetails = {
+  'algarrobo-negro': {
+    hero: '',
+    heroAlt: 'Algarrobo negro (Neltuma nigra)',
+    photos: [
+      {
+        image: '',
+        alt: 'Hojas del algarrobo negro',
+        title: 'Hojas',
+        description: 'Compuestas y bipinnadas, con numerosos foliolos pequeños.'
+      },
+      {
+        image: '',
+        alt: 'Flores del algarrobo negro',
+        title: 'Flores',
+        description: 'Pequeñas, de color amarillo verdoso, agrupadas en inflorescencias alargadas.'
+      },
+      {
+        image: '',
+        alt: 'Frutos del algarrobo negro',
+        title: 'Frutos',
+        description: 'Vainas alargadas, frecuentemente con manchas violáceas u oscuras al madurar.'
+      },
+      {
+        image: '',
+        alt: 'Tronco y corteza del algarrobo negro',
+        title: 'Tronco y corteza',
+        description: 'Corteza generalmente oscura y rugosa en ejemplares adultos.'
+      }
+    ],
+    didYouKnow: 'El algarrobo negro puede cruzarse naturalmente con otros algarrobos. Para distinguirlos debemos observar sus hojas, frutos y ramas, y no solamente el color de su corteza.'
+  },
+  'cucharero': {
     hero: 'cucharero-planta.jpg',
     heroAlt: 'Cucharero (Porlieria microphylla)',
     photos: [
