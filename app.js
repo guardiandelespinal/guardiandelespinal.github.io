@@ -845,6 +845,15 @@ ${p.id === 'algarrobo-chileno' ? `
         <a href="https://creativecommons.org/licenses/by/2.0/"
            target="_blank" rel="noopener noreferrer">CC BY 2.0</a>.
       </li>
+    <li>
+  <strong>Hojas, flores, ramas y espinas:</strong>
+  Consultaplantas (2012).
+  Jardín Botánico de Barcelona, España.
+  <a href="https://commons.wikimedia.org/wiki/File:Prosopis_chilensis_2c.JPG" target="_blank" rel="noopener noreferrer">Hojas</a> |
+  <a href="https://commons.wikimedia.org/wiki/File:Prosopis_chilensis_4c.JPG" target="_blank" rel="noopener noreferrer">Flores</a> |
+  <a href="https://commons.wikimedia.org/wiki/File:Prosopis_chilensis_1c.JPG" target="_blank" rel="noopener noreferrer">Ramas y espinas</a>.
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.
+</li>
     </ul>
 
     <p class="editorial-note">
