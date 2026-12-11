@@ -559,6 +559,43 @@ function renderQuickDetail(p) {
       </div>
       ${extraHTML}
     </section>
+    ${p.id === 'algarrobo-chileno' ? `
+  <section class="detail-section">
+    <h3>Voces y saberes del Espinal</h3>
+
+    <article class="fact">
+      <h4>El Algarrobo Abuelo: un árbol que inspiró poesía</h4>
+
+      <p>En Villa de Merlo, provincia de San Luis, se encuentra un emblemático algarrobo chileno conocido como el Algarrobo Abuelo.</p>
+
+      <p>Este árbol inspiró al poeta argentino Antonio Esteban Agüero a escribir la <em>Cantata del Abuelo Algarrobo</em>, una obra que relaciona la naturaleza, la historia y la identidad de nuestra tierra.</p>
+
+      <p style="text-align:center; font-style:italic;">
+        «¡Catedral de los pájaros!»
+      </p>
+
+      <p style="text-align:center;">
+        <strong>Antonio Esteban Agüero (1917-1970)</strong>
+      </p>
+
+      <p>
+        <a href="https://www.igualdadycalidadcba.gov.ar/SIPEC-CBA/publicaciones/proyarboles/La%20AlgarrobeadaCerroColorado.pdf#page=14"
+           target="_blank" rel="noopener noreferrer">
+          <strong>📖 Leé la Cantata del Abuelo Algarrobo</strong>
+        </a>
+      </p>
+
+      <p><small>Fuente: La Algarrobeada, material educativo de la provincia de Córdoba.</small></p>
+
+      <h4>Para aprender y reflexionar</h4>
+
+      <p>Si un algarrobo centenario pudiera hablar, ¿qué historias nos contaría sobre las personas, los animales y los cambios del paisaje?</p>
+
+      <p>Te invitamos a escribir una poesía dedicada a un árbol nativo de nuestra región.</p>
+
+    </article>
+  </section>
+` : ''}
     ${p.id === 'espinillo' ? `
   <section class="detail-section">
     <h3>Voces y saberes del Espinal</h3>
