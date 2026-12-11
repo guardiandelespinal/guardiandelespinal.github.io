@@ -500,7 +500,7 @@ function renderQuickDetail(p) {
 
     <article class="fact">
       <div style="display:flex;align-items:center;gap:16px;margin-bottom:18px;">
-        <img src="lucas-piccinni.webp"
+        <img src="lucas-piccinni.webp.jpeg"
              alt="Lucas Piccinni, guardaparque"
              loading="lazy"
              style="width:90px;height:90px;object-fit:cover;border-radius:50%;">
