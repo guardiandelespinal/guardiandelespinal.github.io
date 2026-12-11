@@ -752,7 +752,31 @@ function renderDetail(p) {
       </p>
     </section>
     ` : ''}
-
+${p.id === 'algarrobo-negro' ? `
+  <section class="detail-section">
+    <h3>Créditos fotográficos</h3>
+    <ul class="source-list">
+      <li>Fotografía principal: Carlos A. Milanesi.
+        Libro del Árbol, Celulosa Argentina (1973).
+        <a href="https://commons.wikimedia.org/wiki/File:Prosopis-nigra.JPG" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+        Dominio público en Argentina.
+      </li>
+      <li>Flores y hojas: Andrés González.
+        Flora Nativa de Uruguay (2011).
+        <a href="https://commons.wikimedia.org/wiki/File:Prosopis_nigra.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>.
+      </li>
+      <li>Frutos inmaduros: Gonzalo Rivero (2009).
+        <a href="https://commons.wikimedia.org/wiki/File:Algarrobo_fruto.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>.
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>.
+      </li>
+    </ul>
+    <p class="editorial-note">
+      Fotografías de referencia botánica.
+      No corresponden necesariamente a ejemplares de la Reserva Chocancharava.
+    </p>
+  </section>
+` : ''}
 ${p.id === 'cucharero' ? `
     <section class="detail-section">
       <h3>Créditos fotográficos</h3>
