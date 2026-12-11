@@ -69,7 +69,39 @@ function sourceLinks(p) {
 }
 
 // Contenido específico de las fichas rápidas.
-const quickDetails = {'tala': {
+const quickDetails = {'pasionaria': {
+    hero: 'pasionaria-planta.jpg',
+    heroAlt: 'Pasionaria (Passiflora caerulea)',
+    photos: [
+      {
+        image: 'pasionaria-hojas.jpg',
+        alt: 'Hojas de la pasionaria',
+        title: 'Hojas',
+        description: 'Alternas, generalmente divididas en cinco lóbulos.'
+      },
+      {
+        image: 'pasionaria-flores.jpg',
+        alt: 'Flor de la pasionaria',
+        title: 'Flores',
+        description: 'Vistosas, con pétalos claros y una corona de filamentos blancos, azules y violetas.'
+      },
+      {
+        image: 'pasionaria-frutos.jpg',
+        alt: 'Frutos de la pasionaria',
+        title: 'Frutos',
+        description: 'Ovalados, anaranjados al madurar, con numerosas semillas en su interior.'
+      },
+      {
+        image: '',
+        alt: 'Tallos y zarcillos de la pasionaria',
+        title: 'Tallos y zarcillos',
+        description: 'Sus zarcillos se enrollan alrededor de otras plantas o soportes y le permiten trepar.'
+      }
+    ],
+    didYouKnow: 'La pasionaria es una planta hospedadora de la mariposa Espejitos. Sus hojas alimentan a las orugas y sus flores atraen insectos polinizadores. Conservar nuestras plantas nativas también significa proteger la fauna que depende de ellas.'
+  },
+
+  'tala': {
     hero: '',
     heroAlt: 'Tala común (Celtis tala)',
     photos: [
@@ -397,6 +429,41 @@ function renderQuickDetail(p) {
       </div>
       ${extraHTML}
     </section>
+    ${p.id === 'pasionaria' ? `
+    <section class="detail-section">
+      <h3>Una planta que da vida a las mariposas</h3>
+
+      <p>La pasionaria es una planta hospedadora de la mariposa Espejitos. Sus hojas proporcionan alimento a las orugas durante su desarrollo.</p>
+
+      <div class="quick-photo-grid">
+
+        <article class="fact">
+          <img src="pasionaria-oruga.jpg" alt="Oruga de la mariposa Espejitos" loading="lazy">
+          <h4>La oruga</h4>
+          <p>Se alimenta de las hojas de la pasionaria mientras crece y se prepara para su metamorfosis.</p>
+        </article>
+
+        <article class="fact">
+          <img src="pasionaria-mariposa.jpg" alt="Mariposa Espejitos adulta" loading="lazy">
+          <h4>La mariposa Espejitos</h4>
+          <p>Presenta alas anaranjadas y manchas plateadas en su cara inferior, semejantes a pequeños espejos.</p>
+        </article>
+
+      </div>
+
+      <article class="fact">
+        <h4>De huevo a mariposa</h4>
+        <img src="espejitos-ciclo.svg" alt="Ciclo de vida de la mariposa Espejitos" loading="lazy" style="width:100%;height:auto;">
+        <p>Huevo, oruga, crisálida y mariposa adulta: cuatro etapas de una maravillosa transformación.</p>
+      </article>
+
+      <p><strong>Para aprender y explorar:</strong> ¿Qué sucedería con estas mariposas si desaparecieran las plantas que alimentan a sus orugas?</p>
+
+      <p><strong>Ayudemos a conservarlas:</strong> si encontrás orugas en una pasionaria, observalas sin molestarlas ni eliminarlas.</p>
+
+    </section>
+    ` : ''}
+
     ${p.id === 'algarrobo-blanco' ? `
     <section class="detail-section">
       <h3>No todos los algarrobos son iguales</h3>
@@ -528,6 +595,33 @@ function renderDetail(p) {
       <div class="challenge-columns"><article><h4>Primaria · Observar</h4><p>${esc(p.challengePrimary)}</p></article><article><h4>Secundaria · Investigar</h4><p>${esc(p.challengeSecondary)}</p></article></div>
     </section>
     <section class="detail-section sources"><h3>Fuentes para ampliar</h3>${sourceLinks(p)}<p class="editorial-note">La ficha está en desarrollo. Los campos marcados como pendientes se completarán cuando se incorporen referencias específicas y verificables.</p></section>
+  ${p.id === 'pasionaria' ? `
+    <section class="detail-section">
+      <h3>Créditos fotográficos y material educativo</h3>
+
+      <ul class="source-list">
+        <li>Fotografía principal: Antovigano — <a href="https://commons.wikimedia.org/wiki/File:Passiflora_caerulea_flor.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> — CC BY-SA 4.0.</li>
+
+        <li>Hojas y flor: Antovigano — <a href="https://commons.wikimedia.org/wiki/File:Passiflora_caerulea_flor_hojas.jpg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> — CC BY-SA 4.0.</li>
+
+        <li>Flor: Especies-mendoza-23 — Wikimedia Commons — CC BY-SA 4.0.</li>
+
+        <li>Frutos: Flora del Uruguay — Wikimedia Commons — CC BY-SA 3.0.</li>
+
+        <li>Oruga: Jultav — Wikimedia Commons — CC BY-SA 4.0.</li>
+
+        <li>Mariposa Espejitos: Ezequiel Casanovas — Wikimedia Commons — CC BY-SA 4.0.</li>
+
+        <li>Ciclo de vida: Bugboy52.40 — <a href="https://commons.wikimedia.org/wiki/File:EspejitosCiclo.svg" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a> — CC BY-SA 3.0.</li>
+      </ul>
+
+      <p class="editorial-note">
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">Consultar licencia CC BY-SA 4.0</a> ·
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">Consultar licencia CC BY-SA 3.0</a>.
+      </p>
+    </section>
+    ` : ''}
+
   ${p.id === 'tabaquillo' ? `
     <section class="detail-section">
       <h3>Créditos fotográficos</h3>
