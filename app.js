@@ -74,6 +74,37 @@ function sourceLinks(p) {
 
 // Contenido específico de las fichas rápidas.
 const quickDetails = {
+  'algarrobo-chileno': {
+    hero: '',
+    heroAlt: 'Algarrobo chileno (Neltuma chilensis)',
+    photos: [
+      {
+        image: '',
+        alt: 'Hojas del algarrobo chileno',
+        title: 'Hojas',
+        description: 'Compuestas y bipinnadas, con foliolos largos, estrechos y separados entre sí.'
+      },
+      {
+        image: '',
+        alt: 'Flores del algarrobo chileno',
+        title: 'Flores',
+        description: 'Pequeñas, de color amarillo verdoso, agrupadas en inflorescencias alargadas.'
+      },
+      {
+        image: '',
+        alt: 'Frutos del algarrobo chileno',
+        title: 'Frutos',
+        description: 'Vainas alargadas, aplanadas, rectas o curvadas, amarillentas al madurar.'
+      },
+      {
+        image: '',
+        alt: 'Ramas y espinas del algarrobo chileno',
+        title: 'Ramas y espinas',
+        description: 'Ramas flexuosas que pueden presentar espinas largas y resistentes.'
+      }
+    ],
+    didYouKnow: 'Aunque se llama algarrobo chileno, también es nativo de Argentina. Sus foliolos largos y separados ayudan a distinguirlo de otros algarrobos, aunque pueden existir híbridos naturales.'
+  },
   'algarrobo-negro': {
     hero: 'algarrobo-negro-arbol.jpg',
     heroAlt: 'Algarrobo negro (Neltuma nigra)',
