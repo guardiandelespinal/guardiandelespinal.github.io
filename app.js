@@ -720,7 +720,20 @@ function renderDetail(p) {
     </section>
     ` : ''}
 
-${p.id === 'piquillin' ? `
+${p.id === 'cucharero' ? `
+    <section class="detail-section">
+      <h3>Créditos fotográficos</h3>
+      <ul class="source-list">
+        <li>Fotografía principal, hojas y frutos:
+        Lucas Piccinni — Guardaparque.</li>
+      </ul>
+      <p class="editorial-note">
+        Fotografías cedidas con autorización
+        para su publicación en el herbario
+        educativo Guardianes del Espinal.
+      </p>
+    </section>
+` : ''}${p.id === 'piquillin' ? `
   <section>
     <h3>Créditos fotográficos</h3>
     <ul>
