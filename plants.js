@@ -227,5 +227,37 @@ const plants = [
       ['Naturalis – Guayacán / Porlieria microphylla, Universidad Nacional de La Plata', 'https://api.naturalis.fcnym.unlp.edu.ar/server/api/core/bitstreams/5345a17d-888d-4485-897b-a703cb21f45d/content'],
       ['Frutos de leñosas nativas de Argentina – Universidad Nacional de Santiago del Estero', 'https://fcf.unse.edu.ar/archivos/publicaciones/Frutos%20de%20lenosas%20nativas%20de%20Argentina%20-%20ebook.pdf']
     ]
+  },
+  {
+    id: 'algarrobo-negro',
+    common: 'Algarrobo negro',
+    scientific: 'Neltuma nigra (sin. Prosopis nigra)',
+    type: 'Árbol',
+
+    region: 'Especie nativa de Argentina, presente en Córdoba y característica de ambientes del Espinal y del Chaco. Su presencia dentro de la Reserva Chocancharava requiere confirmación local.',
+
+    description: 'Árbol de aproximadamente 3 a 8 metros de altura, de copa amplia y corteza oscura y rugosa en ejemplares adultos. Sus hojas son compuestas y bipinnadas, con numerosos folíolos pequeños. Puede presentar espinas en sus ramas.',
+
+    flower: 'Flores pequeñas de color amarillo verdoso, agrupadas en inflorescencias alargadas. Florece principalmente durante la primavera.',
+
+    fruit: 'Vainas alargadas, generalmente amarillentas con manchas violáceas u oscuras frecuentes al madurar. Contienen semillas rodeadas de una pulpa dulce.',
+
+    uses: 'Sus frutos se han utilizado tradicionalmente para elaborar harina, patay, arrope y aloja. Su madera también ha sido aprovechada por las comunidades rurales.',
+
+    culture: 'El algarrobo forma parte del patrimonio alimentario y cultural de los pueblos originarios y las comunidades rurales de Argentina. Sus frutos representan un importante recurso del monte nativo.',
+
+    ecology: 'Proporciona sombra, refugio y alimento a numerosos animales. Sus flores ofrecen recursos a los insectos polinizadores y sus frutos favorecen la alimentación de la fauna. Puede establecer asociaciones con bacterias fijadoras de nitrógeno.',
+
+    didYouKnow: 'El algarrobo negro puede hibridarse naturalmente con otros algarrobos. Por eso, para identificarlo correctamente debemos observar varias características de sus hojas, frutos y ramas.',
+
+    challengePrimary: 'Observá las hojas y los frutos del algarrobo negro. Dibujalos y comparalos con los del algarrobo blanco.',
+
+    challengeSecondary: 'Investigá cómo intervienen los algarrobos en el ciclo del nitrógeno y explicá su importancia para la conservación del monte nativo.',
+
+    sources: [
+      ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
+      ['Sistema de Información de Biodiversidad - Administración de Parques Nacionales', 'https://sib.gob.ar/'],
+      ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
+    ]
   }
-];
+  ];
