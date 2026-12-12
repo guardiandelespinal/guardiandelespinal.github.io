@@ -291,5 +291,37 @@ const plants = [
       ['Sistema de Información de Biodiversidad - Administración de Parques Nacionales', 'https://sib.gob.ar/'],
       ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
     ]
+ },
+  {
+    id: 'moradillo',
+    common: 'Moradillo',
+    scientific: 'Schinus fasciculatus',
+    type: 'Arbusto',
+
+    region: 'Especie nativa de Argentina, presente en Córdoba y característica de ambientes del Espinal, Chaco y Monte. Su presencia está documentada en Río Cuarto. Dentro de la Reserva Chocancharava requiere confirmación mediante registros locales.',
+
+    description: 'Arbusto o árbol pequeño de hasta aproximadamente 3 metros de altura, muy ramificado, con ramas frecuentemente terminadas en espinas. Presenta hojas simples, pequeñas y de forma variable, que pueden encontrarse agrupadas sobre las ramas.',
+
+    flower: 'Flores pequeñas, blanquecinas o amarillentas, agrupadas en inflorescencias.',
+
+    fruit: 'Fruto pequeño, globoso, de tipo drupa, de aproximadamente 4 a 5 mm de diámetro, que adquiere tonalidades violáceas al madurar.',
+
+    uses: 'Se han registrado aprovechamientos tradicionales de distintas especies del género Schinus. Los usos específicos del moradillo en nuestra región quedan pendientes de documentación. No se recomienda su consumo ni utilización medicinal sin asesoramiento especializado.',
+
+    culture: 'El moradillo forma parte del patrimonio natural de los bosques nativos cordobeses. Sus nombres populares pueden variar entre regiones, por lo que es importante utilizar el nombre científico para evitar confusiones con otros molles.',
+
+    ecology: 'Sus frutos ofrecen alimento a las aves, que contribuyen a dispersar sus semillas. Su ramaje proporciona refugio a pequeños animales. También establece relaciones con insectos capaces de inducir la formación de agallas en sus tejidos.',
+
+    didYouKnow: 'Las agallas son modificaciones de los tejidos vegetales que pueden ser inducidas por ciertos insectos. El moradillo ofrece una oportunidad para descubrir las relaciones entre las plantas y los pequeños habitantes del bosque.',
+
+    challengePrimary: 'Observá las hojas del moradillo y comparalas con las del molle de beber. Dibujá una hoja de cada especie. ¿Qué diferencias encontrás?',
+
+    challengeSecondary: 'Investigá qué son las agallas vegetales y cómo se relacionan los insectos que las producen con sus plantas hospedadoras. ¿Qué beneficios obtienen los insectos?',
+
+    sources: [
+      ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
+      ['Sistema de Información de Biodiversidad - Schinus fasciculatus', 'https://sib.gob.ar/especies/schinus-fasciculatus'],
+      ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
+    ]
   }
 ];
