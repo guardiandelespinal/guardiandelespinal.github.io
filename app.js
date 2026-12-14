@@ -28,7 +28,7 @@ const plantPhotos = {
 const photoMarkup = (p, detail = false) => {
   const src = plantPhotos[p.id];
   if (src) {
-    return `<img class="${detail ? 'detail-photo-image' : 'photo-image'}" src="${src}" alt="${esc(p.common)} (${esc(p.scientific)})" loading="lazy">`;
+  return `<img class="${detail ? 'detail-photo-image' : 'photo-image'}" src="${src}" alt="${esc(p.common)} (${esc(p.scientific)})" loading="lazy" onerror="this.onerror=null; this.outerHTML='<div style=&quot;min-height:175px;display:flex;align-items:center;justify-content:center;background:#edf4e9;color:#245c36;text-align:center;padding:12px;border-radius:8px;&quot;>🌿 Fotografía pendiente de incorporación</div>';">`;
   }
   return detail
     ? `<div class="detail-photo"><span aria-hidden="true">✿</span><div><strong>Fotografía botánica de ${esc(p.common)}</strong><small>Imagen pendiente de verificación de identidad, procedencia y licencia</small></div></div>`
@@ -547,7 +547,7 @@ function renderQuickDetail(p) {
   const photosHTML = q.photos.map(photo => `
     <article class="fact">
       ${photo.image
-        ? `<img src="${photo.image}" alt="${esc(photo.alt)}" loading="lazy">`
+   ? `<img src="${photo.image}" alt="${esc(photo.alt)}" loading="lazy" onerror="this.onerror=null; this.outerHTML='<div style=&quot;min-height:150px;display:flex;align-items:center;justify-content:center;background:#edf4e9;color:#245c36;text-align:center;padding:12px;border-radius:8px;&quot;>🌿 Fotografía pendiente de incorporación</div>';">`
         : `<div style="min-height:150px;display:flex;align-items:center;justify-content:center;background:#edf1e7;color:#61745a;text-align:center;padding:12px;">Fotografía pendiente</div>`
       }
       <h4>${esc(photo.title)}</h4>
@@ -576,7 +576,8 @@ function renderQuickDetail(p) {
       <img class="detail-photo-image"
            src="${q.hero}"
            alt="${esc(q.heroAlt)}"
-           loading="lazy">
+     loading="lazy"
+onerror="this.onerror=null; this.outerHTML='<div style=&quot;min-height:175px;display:flex;align-items:center;justify-content:center;background:#edf4e9;color:#245c36;text-align:center;padding:12px;border-radius:8px;&quot;>🌿 Fotografía principal pendiente de incorporación</div>';">
     ` : `
       <div style="min-height:175px;display:flex;align-items:center;justify-content:center;background:#edf1e7;color:#61745a;border-radius:8px;">
         Fotografía principal pendiente
