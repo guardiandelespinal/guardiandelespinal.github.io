@@ -832,7 +832,7 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
       <h3>🌿 ¿Sabías que...?</h3>
       <p>${esc(q.didYouKnow)}</p>
     </section>
-
+${collaborationMarkup(p)}
     <button class="button-link" id="show-full-detail" type="button">
       Conocé más sobre esta especie →
     </button>
@@ -847,7 +847,54 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
 
   window.scrollTo({top: 0, behavior: 'smooth'});
 }
+function collaborationMarkup(p) {
+  const pendingPhotos = [
+    'moradillo',
+    'tala',
+    'peperina',
+    'tabaquillo',
+    'mistol',
+    'pasionaria',
+    'piquillin',
+    'cucharero',
+    'algarrobo-negro'
+  ];
 
+  if (!pendingPhotos.includes(p.id)) return '';
+
+  const subject = encodeURIComponent(
+    'Aporte al herbario - ' + p.common
+  );
+
+  return `
+    <section class="detail-section"
+      style="background:#edf4e9; border-left:5px solid #245c36; border-radius:12px; padding:20px; margin:24px 0;">
+
+      <h3>🌿 ¿Tenés fotografías de esta especie?</h3>
+
+      <p><strong>Ayudanos a completar nuestro herbario.</strong></p>
+
+      <p>Estamos buscando fotografías y observaciones de ${esc(p.common)} (${esc(p.scientific)}).</p>
+
+      <p>Tu aporte será revisado antes de su publicación y contará con el reconocimiento de su autor.</p>
+
+      <p>Envianos tus fotografías propias, indicando lugar, fecha, autoría y autorización de publicación.</p>
+
+      <div style="text-align:center; margin-top:20px;">
+
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=guardianesdelespinal@gmail.com&amp;su=${subject}"
+           target="_blank" rel="noopener noreferrer"
+           style="display:inline-block; background:#245c36; color:white; padding:12px 24px; border-radius:8px; text-decoration:none; font-weight:bold;">
+           Enviar mi aporte
+        </a>
+
+        <p><small>guardianesdelespinal@gmail.com</small></p>
+
+      </div>
+
+    </section>
+  `;
+}
 function renderDetail(p) {
   document.body.classList.add('detail-open');
   controls.hidden = true;
@@ -861,8 +908,9 @@ function renderDetail(p) {
       <p class="detail-scientific">${esc(p.scientific)}</p>
       <p class="detail-region">${esc(p.region)}</p>
     </header>
-    ${photoMarkup(p, true)}
-    <section class="detail-section">
+   ${photoMarkup(p, true)}
+${collaborationMarkup(p)}
+<section class="detail-section">
       <p class="section-kicker">01 · Conocer la especie</p><h3>Parte científica</h3>
       <div class="facts-grid">
         <article class="fact"><h4>Descripción botánica</h4><p>${esc(p.description)}</p></article>
