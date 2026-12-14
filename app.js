@@ -21,7 +21,8 @@ const plantPhotos = {
   'mistol': 'Mistol_Sarcomphalus_mistol.jpg',
   'molle': 'Molle_Lithraea_molleoides.jpg',
   'peperina': 'Peperina_Minthostachys_verticillata.jpg',
-  'tabaquillo': 'Polylepis_Australis.jpg'
+  'tabaquillo': 'Polylepis_Australis.jpg',
+  'moradillo': 'moradillo-planta.jpg'
 };
 
 const photoMarkup = (p, detail = false) => {
@@ -75,7 +76,37 @@ function sourceLinks(p) {
 
 // Contenido específico de las fichas rápidas.
 const quickDetails = {
-  'algarrobo-chileno': {
+ 'moradillo': {
+    hero: 'moradillo-planta.jpg',
+    heroAlt: 'Moradillo (Schinus fasciculatus)',
+    photos: [
+      {
+        image: 'moradillo-hojas.jpg',
+        alt: 'Hojas del moradillo',
+        title: 'Hojas',
+        description: 'Simples, pequeñas y de forma variable, frecuentemente agrupadas sobre las ramas.'
+      },
+      {
+        image: 'moradillo-flores.jpg',
+        alt: 'Flores del moradillo',
+        title: 'Flores',
+        description: 'Pequeñas, blanquecinas o amarillentas, agrupadas en inflorescencias.'
+      },
+      {
+        image: 'moradillo-frutos.jpg',
+        alt: 'Frutos del moradillo',
+        title: 'Frutos',
+        description: 'Pequeñas drupas globosas que adquieren tonalidades violáceas al madurar.'
+      },
+      {
+        image: 'moradillo-ramas.jpg',
+        alt: 'Ramas y espinas del moradillo',
+        title: 'Ramas y espinas',
+        description: 'Ramas muy ramificadas, frecuentemente terminadas en espinas.'
+      }
+    ]
+  },
+   'algarrobo-chileno': {
     hero: 'algarrobo-chileno-arbol.jpg',
     heroAlt: 'Algarrobo chileno (Neltuma chilensis)',
     photos: [
