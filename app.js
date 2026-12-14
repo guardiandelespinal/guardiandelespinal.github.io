@@ -104,7 +104,8 @@ const quickDetails = {
         title: 'Ramas y espinas',
         description: 'Ramas muy ramificadas, frecuentemente terminadas en espinas.'
       }
-    ]
+    ],
+    didYouKnow: 'En el moradillo podemos encontrar unas estructuras llamadas agallas. Se forman cuando ciertos insectos inducen cambios en los tejidos de la planta. Algunas les proporcionan alimento y refugio durante su desarrollo. Son un ejemplo de las sorprendentes relaciones entre las plantas y los insectos.'
   },
    'algarrobo-chileno': {
     hero: 'algarrobo-chileno-arbol.jpg',
