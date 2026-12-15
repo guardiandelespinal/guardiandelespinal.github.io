@@ -295,33 +295,32 @@ const plants = [
   {
     id: 'moradillo',
     common: 'Moradillo',
-    scientific: 'Schinus fasciculatus',
-    type: 'Arbusto',
+ scientific: 'Schinus fasciculatus (Griseb.) I. M. Johnst. var. fasciculatus',
+type: 'Arbusto',
 
-    region: 'Especie nativa de Argentina, presente en Córdoba y característica de ambientes del Espinal, Chaco y Monte. Su presencia está documentada en Río Cuarto. Dentro de la Reserva Chocancharava requiere confirmación mediante registros locales.',
+region: 'Especie nativa de Argentina, Bolivia y Paraguay. En Córdoba es abundante y habita en la Pampa Medanosa, Pampa Arenosa Alta, Pampas de Altura, Pampas Loéssica Plana y Alta, Valles Intermontanos, Llanura Chaqueña, Bolsón Chaqueño y Sierras del Sur. Su presencia específica en la Reserva Chocancharava requiere confirmación mediante registros locales.',
 
-    description: 'Arbusto o árbol pequeño de hasta aproximadamente 3 metros de altura, muy ramificado, con ramas frecuentemente terminadas en espinas. Presenta hojas simples, pequeñas y de forma variable, que pueden encontrarse agrupadas sobre las ramas.',
+description: 'Arbusto o árbol de hasta 8 metros de altura, con ramas espinescentes que adquieren una coloración grisácea al madurar. Sus hojas son simples, de formas y tamaños variables, con bordes enteros, redondeadamente dentados o lobulados. Las hojas mayores miden entre 15 y 40 mm de largo y las menores entre 8 y 20 mm. Pertenece a la familia Anacardiaceae. Su sinónimo botánico es Duvaua fasciculata Griseb.',
 
-    flower: 'Flores pequeñas, blanquecinas o amarillentas, agrupadas en inflorescencias.',
+flower: 'Flores pequeñas agrupadas en racimos axilares de 8 a 20 mm de longitud. Presenta flores estaminadas (masculinas) y pistiladas (femeninas). Florece en primavera y su polinización se realiza mediante insectos.',
 
-    fruit: 'Fruto pequeño, globoso, de tipo drupa, de aproximadamente 4 a 5 mm de diámetro, que adquiere tonalidades violáceas al madurar.',
-
+fruit: 'Fruto esférico de tipo drupa, de color violáceo y aproximadamente 5 mm de diámetro. Fructifica en verano. Sus semillas se dispersan mediante animales.',
     uses: 'Se han registrado aprovechamientos tradicionales de distintas especies del género Schinus. Los usos específicos del moradillo en nuestra región quedan pendientes de documentación. No se recomienda su consumo ni utilización medicinal sin asesoramiento especializado.',
 
     culture: 'El moradillo forma parte del patrimonio natural de los bosques nativos cordobeses. Sus nombres populares pueden variar entre regiones, por lo que es importante utilizar el nombre científico para evitar confusiones con otros molles.',
 
-    ecology: 'Sus frutos ofrecen alimento a las aves, que contribuyen a dispersar sus semillas. Su ramaje proporciona refugio a pequeños animales. También establece relaciones con insectos capaces de inducir la formación de agallas en sus tejidos.',
-
+    ecology: 'Sus flores son polinizadas por insectos y sus frutos son dispersados por animales. Estas relaciones favorecen la reproducción de la especie y contribuyen a la regeneración natural del monte nativo.',
     didYouKnow: 'Las agallas son modificaciones de los tejidos vegetales que pueden ser inducidas por ciertos insectos. El moradillo ofrece una oportunidad para descubrir las relaciones entre las plantas y los pequeños habitantes del bosque.',
 
     challengePrimary: 'Observá las hojas del moradillo y comparalas con las del molle de beber. Dibujá una hoja de cada especie. ¿Qué diferencias encontrás?',
 
     challengeSecondary: 'Investigá qué son las agallas vegetales y cómo se relacionan los insectos que las producen con sus plantas hospedadoras. ¿Qué beneficios obtienen los insectos?',
 
-    sources: [
-      ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
-      ['Sistema de Información de Biodiversidad - Schinus fasciculatus', 'https://sib.gob.ar/especies/schinus-fasciculatus'],
-      ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
-    ]
+   sources: [
+  ['Flora de la Provincia de Córdoba (2025) - Tomo I, pág. 542 - Editorial UNC', 'https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-i-ebook/'],
+  ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
+  ['Sistema de Información de Biodiversidad - Schinus fasciculatus', 'https://sib.gob.ar/especies/schinus-fasciculatus'],
+  ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
+]
   }
 ];
