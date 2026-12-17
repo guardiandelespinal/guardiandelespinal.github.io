@@ -10,6 +10,7 @@ const byId = id => plants.find(p => p.id === id);
 
 // Fotografías publicadas en la raíz del repositorio.
 const plantPhotos = {
+  'quebracho-blanco': 'quebracho-blanco-arbol.jpg',
   'sombra-de-toro': 'sombra-de-toro-arbol.jpg',
   'cina-cina': 'cina-cina-arbol.jpg',
    'algarrobo-chileno': 'algarrobo-chileno-arbol.jpg',
@@ -78,6 +79,37 @@ function sourceLinks(p) {
 
 // Contenido específico de las fichas rápidas.
 const quickDetails = {
+'quebracho-blanco': {
+    hero: 'quebracho-blanco-arbol.jpg',
+    heroAlt: 'Quebracho blanco (Aspidosperma quebracho-blanco)',
+    photos: [
+      {
+        image: 'quebracho-blanco-hojas.jpg',
+        alt: 'Hojas del quebracho blanco',
+        title: 'Hojas',
+        description: 'Hojas estrechas, rígidas y generalmente agrupadas de a tres, terminadas en una punta espinosa.'
+      },
+      {
+        image: 'quebracho-blanco-flores.jpg',
+        alt: 'Flores del quebracho blanco',
+        title: 'Flores',
+        description: 'Flores pequeñas, blancas y perfumadas, agrupadas en inflorescencias.'
+      },
+      {
+        image: 'quebracho-blanco-frutos.jpg',
+        alt: 'Frutos y semillas del quebracho blanco',
+        title: 'Frutos y semillas',
+        description: 'Frutos leñosos que se abren al madurar y liberan semillas provistas de un ala membranosa.'
+      },
+      {
+        image: 'quebracho-blanco-corteza.jpg',
+        alt: 'Tronco y corteza del quebracho blanco',
+        title: 'Tronco y corteza',
+        description: 'Corteza gruesa, grisácea y rugosa, con profundas fisuras en los ejemplares adultos.'
+      }
+    ],
+    didYouKnow: 'Las semillas del quebracho blanco poseen un ala membranosa que facilita su desplazamiento con el viento. Este mecanismo de dispersión natural se llama anemocoria y permite que las semillas lleguen a nuevos lugares donde pueden germinar.'
+  },
   'sombra-de-toro': {
     hero: 'sombra-de-toro-arbol.jpg',
     heroAlt: 'Sombra de toro (Jodina rhombifolia)',
@@ -979,6 +1011,16 @@ ${p.id === 'cina-cina' ? `
     </a>
   </p>
 ` : ''}
+ ${p.id === 'quebracho-blanco' ? `
+  <p class="editorial-note">
+    <strong>Fuente científica:</strong>
+    <a href="https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-i-ebook/"
+       target="_blank" rel="noopener noreferrer">
+      Flora de la Provincia de Córdoba (2025).
+      Tomo I, pág. 616. Editorial UNC.
+    </a>
+  </p>
+` : ''}
     <p class="editorial-note">
       Fotografías: consultar los créditos y licencias en la ficha completa.
     </p>
@@ -991,6 +1033,7 @@ ${p.id === 'cina-cina' ? `
 }
 function collaborationMarkup(p) {
 const pendingPhotos = [
+  'quebracho-blanco',
   'sombra-de-toro',  
   'cina-cina',
   'molle',
