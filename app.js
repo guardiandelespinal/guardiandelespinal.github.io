@@ -77,36 +77,36 @@ function sourceLinks(p) {
 // Contenido específico de las fichas rápidas.
 const quickDetails = {
  'moradillo': {
-    hero: 'moradillo-planta.jpg',
-    heroAlt: 'Moradillo (Schinus fasciculatus)',
-    photos: [
-      {
-        image: 'moradillo-hojas.jpg',
-        alt: 'Hojas del moradillo',
-        title: 'Hojas',
-        description: 'Simples, pequeñas y de forma variable, frecuentemente agrupadas sobre las ramas.'
-      },
-      {
-        image: 'moradillo-flores.jpg',
-        alt: 'Flores del moradillo',
-        title: 'Flores',
-        description: 'Pequeñas, blanquecinas o amarillentas, agrupadas en inflorescencias.'
-      },
-      {
-        image: 'moradillo-frutos.jpg',
-        alt: 'Frutos del moradillo',
-        title: 'Frutos',
-        description: 'Pequeñas drupas globosas que adquieren tonalidades violáceas al madurar.'
-      },
-      {
-        image: 'moradillo-ramas.jpg',
-        alt: 'Ramas y espinas del moradillo',
-        title: 'Ramas y espinas',
-        description: 'Ramas muy ramificadas, frecuentemente terminadas en espinas.'
-      }
-    ],
-    didYouKnow: 'En el moradillo podemos encontrar unas estructuras llamadas agallas. Se forman cuando ciertos insectos inducen cambios en los tejidos de la planta. Algunas les proporcionan alimento y refugio durante su desarrollo. Son un ejemplo de las sorprendentes relaciones entre las plantas y los insectos.'
-  },
+  hero: 'moradillo-planta.jpg',
+  heroAlt: 'Moradillo (Schinus fasciculatus)',
+  photos: [
+    {
+      image: 'moradillo-hojas.jpg',
+      alt: 'Hojas del moradillo',
+      title: 'Hojas',
+      description: 'Hojas simples, de distintos tamaños y formas. Sus bordes pueden ser lisos, dentados o lobulados.'
+    },
+    {
+      image: 'moradillo-flores.jpg',
+      alt: 'Flores del moradillo',
+      title: 'Flores',
+      description: 'Flores pequeñas agrupadas en racimos. Aparecen en primavera y son polinizadas por insectos.'
+    },
+    {
+      image: 'moradillo-frutos.jpg',
+      alt: 'Frutos del moradillo',
+      title: 'Frutos',
+      description: 'Frutos redondeados de aproximadamente 5 mm, de color violáceo al madurar. Aparecen en verano y los animales ayudan a dispersar sus semillas.'
+    },
+    {
+      image: 'moradillo-ramas.jpg',
+      alt: 'Ramas y espinas del moradillo',
+      title: 'Ramas y espinas',
+      description: 'Ramas que suelen terminar en espinas y adquieren una coloración grisácea al madurar.'
+    }
+  ],
+  didYouKnow: 'Las agallas son estructuras que se forman cuando ciertos insectos inducen cambios en los tejidos de las plantas. Algunas les proporcionan alimento y refugio durante su desarrollo. Son un ejemplo de las sorprendentes relaciones entre las plantas y los insectos.'
+},
    'algarrobo-chileno': {
     hero: 'algarrobo-chileno-arbol.jpg',
     heroAlt: 'Algarrobo chileno (Neltuma chilensis)',
