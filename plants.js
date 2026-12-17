@@ -321,5 +321,36 @@ fruit: 'Fruto esférico de tipo drupa, de color violáceo y aproximadamente 5 mm
   ['Sistema de Información de Biodiversidad - Schinus fasciculatus', 'https://sib.gob.ar/especies/schinus-fasciculatus'],
   ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
 ]
-  }
-];
+ },
+  {
+    id: 'cina-cina',
+    common: 'Cina cina',
+    scientific: 'Parkinsonia aculeata L.',
+    type: 'Árbol',
+
+    region: 'Especie nativa de Córdoba, frecuente en bordes de caminos, terrenos bajos y márgenes de cursos de agua. Existen registros botánicos en el departamento Río Cuarto, entre Holmberg y Vicuña Mackenna. Su presencia específica dentro de la Reserva Chocancharava requiere confirmación mediante registros locales.',
+
+    description: 'Arbusto o árbol de hasta 8 metros de altura, con tronco corto y copa amplia. Sus ramas son verdes, lisas y flexuosas, con tres espinas por nudo. Presenta hojas compuestas con numerosos folíolos pequeños y separados entre sí. Pertenece a la familia Fabaceae (Leguminosae).',
+
+    flower: 'Flores amarillas con manchas rojizas, agrupadas en racimos. Atraen insectos polinizadores.',
+
+    fruit: 'Fruto de tipo legumbre, alargado y cilíndrico, de color castaño cobrizo al madurar, con estrechamientos entre las semillas.',
+
+    uses: 'Se utiliza tradicionalmente como planta ornamental y para formar cercos vivos. También se registran usos en la medicina popular, que no constituyen recomendaciones terapéuticas.',
+
+    culture: 'La cina cina forma parte del patrimonio vegetal cordobés. Sus flores amarillas y ramas verdes permiten reconocerla fácilmente. Los saberes y experiencias de nuestra comunidad quedan abiertos a futuras incorporaciones.',
+
+    ecology: 'Es una especie melífera que ofrece recursos florales a las abejas y otros insectos polinizadores. Su ramaje proporciona refugio a pequeños animales.',
+
+    didYouKnow: 'Las ramas verdes de la cina cina pueden realizar fotosíntesis, incluso cuando la planta pierde parte de sus hojas. Esta característica contribuye a su adaptación a ambientes secos.',
+
+    challengePrimary: 'Observá las ramas verdes, las hojas y las flores de la cina cina. Dibujá las características que te permiten reconocerla. Recordá no tocar sus espinas.',
+
+    challengeSecondary: 'Investigá qué ventajas representa para la cina cina tener ramas verdes capaces de realizar fotosíntesis y hojas con folíolos pequeños en ambientes con escasez de agua.',
+
+    sources: [
+      ['Flora de la Provincia de Córdoba (2025) - Tomo III, pág. 545 - Editorial UNC', 'https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-iii-ebook/'],
+      ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
+      ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
+    ]
+  };
