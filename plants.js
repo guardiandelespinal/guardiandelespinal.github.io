@@ -449,5 +449,37 @@ fruit: 'Fruto esférico de tipo drupa, de color violáceo y aproximadamente 5 mm
       ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
       ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
     ]
+   },
+  {
+    id: 'tusca',
+    common: 'Tusca',
+    scientific: 'Vachellia aroma (Gillies ex Hook. & Arn.) Seigler & Ebinger',
+    type: 'Árbol',
+
+    region: 'Especie nativa de Perú, Bolivia, Paraguay, Uruguay y Argentina. Es muy abundante en Córdoba y habita en distintas regiones, entre ellas las Sierras del Sur y la Pampa Loéssica Alta. Su presencia específica en la Reserva Chocancharava requiere confirmación mediante registros locales.',
+
+    description: 'Árbol o arbusto de 1 a 6 metros de altura, perteneciente a la familia Fabaceae. Presenta ramas con espinas castaño-rojizas o blanquecinas y hojas compuestas bipinnadas con numerosos folíolos pequeños. Su sinónimo botánico más conocido es Acacia aroma.',
+
+    flower: 'Flores amarillas y perfumadas, agrupadas en pequeñas cabezuelas globosas.',
+
+    fruit: 'Frutos de tipo legumbre, de hasta 15 cm de longitud, rectos o curvados, que pueden presentar estrechamientos entre las semillas, semejantes a un collar de cuentas.',
+
+    uses: 'Se registran usos tradicionales como leña y en medicina popular. Estos conocimientos forman parte del patrimonio cultural y no constituyen recomendaciones terapéuticas.',
+
+    culture: 'También se conoce con los nombres populares de aromo y espinillo. Los saberes y experiencias de nuestra comunidad sobre esta especie quedan abiertos a futuras incorporaciones.',
+
+    ecology: 'Sus flores ofrecen recursos a los insectos polinizadores. Como integrante de la flora nativa, contribuye a la biodiversidad de los ambientes donde crece.',
+
+    didYouKnow: 'La tusca y el espinillo tienen flores amarillas muy parecidas. Sin embargo, la forma de sus frutos permite reconocer diferencias entre ambas especies.',
+
+    challengePrimary: 'Observá las flores y los frutos de la tusca sin tocar sus espinas. Dibujá un fruto y comparalo con el del espinillo.',
+
+    challengeSecondary: 'Investigá las diferencias botánicas entre Vachellia aroma y Vachellia caven. Compará sus hojas, espinas y frutos.',
+
+    sources: [
+      ['Flora de la Provincia de Córdoba (2025) - Tomo III, pág. 592 - Editorial UNC', 'https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-iii-ebook/'],
+      ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
+      ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
+    ]
   }
 ];
