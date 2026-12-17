@@ -838,7 +838,16 @@ ${collaborationMarkup(p)}
     <button class="button-link" id="show-full-detail" type="button">
       Conocé más sobre esta especie →
     </button>
-
+${p.id === 'moradillo' ? `
+  <p class="editorial-note">
+    <strong>Fuente científica:</strong>
+    <a href="https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-i-ebook/"
+       target="_blank" rel="noopener noreferrer">
+      Flora de la Provincia de Córdoba (2025).
+      Tomo I, pág. 542. Editorial UNC.
+    </a>
+  </p>
+` : ''}
     <p class="editorial-note">
       Fotografías: consultar los créditos y licencias en la ficha completa.
     </p>
