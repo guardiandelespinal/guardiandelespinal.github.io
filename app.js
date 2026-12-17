@@ -10,6 +10,7 @@ const byId = id => plants.find(p => p.id === id);
 
 // Fotografías publicadas en la raíz del repositorio.
 const plantPhotos = {
+   'lagana-de-perro': 'lagana-de-perro-planta.jpg',
   'quebracho-blanco': 'quebracho-blanco-arbol.jpg',
   'sombra-de-toro': 'sombra-de-toro-arbol.jpg',
   'cina-cina': 'cina-cina-arbol.jpg',
@@ -79,7 +80,38 @@ function sourceLinks(p) {
 
 // Contenido específico de las fichas rápidas.
 const quickDetails = {
-'quebracho-blanco': {
+'lagana-de-perro': {
+    hero: 'lagana-de-perro-planta.jpg',
+    heroAlt: 'Lagaña de perro (Erythrostemon gilliesii)',
+    photos: [
+      {
+        image: 'lagana-de-perro-hojas.jpg',
+        alt: 'Hojas de la lagaña de perro',
+        title: 'Hojas',
+        description: 'Hojas compuestas, bipinnadas, con numerosos folíolos pequeños.'
+      },
+      {
+        image: 'lagana-de-perro-flores.jpg',
+        alt: 'Flores de la lagaña de perro',
+        title: 'Flores',
+        description: 'Flores amarillas con largos estambres rojos. Son visitadas por mariposas de la familia Sphingidae.'
+      },
+      {
+        image: 'lagana-de-perro-frutos.jpg',
+        alt: 'Frutos y semillas de la lagaña de perro',
+        title: 'Frutos y semillas',
+        description: 'Vainas ligeramente curvadas que se abren al madurar y dispersan sus semillas.'
+      },
+      {
+        image: 'lagana-de-perro-ramas.jpg',
+        alt: 'Ramas de la lagaña de perro',
+        title: 'Ramas',
+        description: 'Observá la ramificación del arbusto y la disposición de sus hojas. Es una planta tóxica: no la manipules ni la consumas.'
+      }
+    ],
+    didYouKnow: 'A diferencia del quebracho blanco, que dispersa sus semillas mediante el viento, la lagaña de perro posee frutos que se abren bruscamente al madurar y expulsan sus semillas. Este mecanismo se denomina autocoria.'
+  },
+  'quebracho-blanco': {
     hero: 'quebracho-blanco-arbol.jpg',
     heroAlt: 'Quebracho blanco (Aspidosperma quebracho-blanco)',
     photos: [
@@ -1021,6 +1053,16 @@ ${p.id === 'cina-cina' ? `
     </a>
   </p>
 ` : ''}
+ ${p.id === 'lagana-de-perro' ? `
+  <p class="editorial-note">
+    <strong>Fuente científica:</strong>
+    <a href="https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-iii-ebook/"
+       target="_blank" rel="noopener noreferrer">
+      Flora de la Provincia de Córdoba (2025).
+      Tomo III, pág. 525. Editorial UNC.
+    </a>
+  </p>
+` : ''}
     <p class="editorial-note">
       Fotografías: consultar los créditos y licencias en la ficha completa.
     </p>
@@ -1033,6 +1075,7 @@ ${p.id === 'cina-cina' ? `
 }
 function collaborationMarkup(p) {
 const pendingPhotos = [
+  'lagana-de-perro',
   'quebracho-blanco',
   'sombra-de-toro',  
   'cina-cina',
