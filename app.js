@@ -10,6 +10,7 @@ const byId = id => plants.find(p => p.id === id);
 
 // Fotografías publicadas en la raíz del repositorio.
 const plantPhotos = {
+  'sombra-de-toro': 'sombra-de-toro-arbol.jpg',
   'cina-cina': 'cina-cina-arbol.jpg',
    'algarrobo-chileno': 'algarrobo-chileno-arbol.jpg',
    'algarrobo-negro': 'algarrobo-negro-arbol.jpg',
@@ -77,6 +78,37 @@ function sourceLinks(p) {
 
 // Contenido específico de las fichas rápidas.
 const quickDetails = {
+  'sombra-de-toro': {
+    hero: 'sombra-de-toro-arbol.jpg',
+    heroAlt: 'Sombra de toro (Jodina rhombifolia)',
+    photos: [
+      {
+        image: 'sombra-de-toro-hojas.jpg',
+        alt: 'Hojas de sombra de toro',
+        title: 'Hojas',
+        description: 'Hojas simples, rígidas y romboidales, con puntas espinosas en sus ángulos.'
+      },
+      {
+        image: 'sombra-de-toro-flores.jpg',
+        alt: 'Flores de sombra de toro',
+        title: 'Flores',
+        description: 'Flores pequeñas y verdosas, agrupadas en conjuntos de 7 a 8 flores.'
+      },
+      {
+        image: 'sombra-de-toro-frutos.jpg',
+        alt: 'Frutos de sombra de toro',
+        title: 'Frutos',
+        description: 'Frutos redondeados y rugosos, divididos en cinco segmentos.'
+      },
+      {
+        image: 'sombra-de-toro-ramas.jpg',
+        alt: 'Ramas de sombra de toro',
+        title: 'Ramas',
+        description: 'Ramas con hojas alternas y puntas espinosas. Observalas sin tocarlas.'
+      }
+    ],
+    didYouKnow: 'La sombra de toro es una planta hemiparásita. Puede realizar fotosíntesis, pero también obtiene agua y nutrientes minerales mediante conexiones con las raíces de otras plantas. Es un ejemplo de las relaciones que existen entre las plantas debajo del suelo.'
+  },
   'cina-cina': {
     hero: 'cina-cina-arbol.jpg',
     heroAlt: 'Cina cina (Parkinsonia aculeata)',
@@ -937,6 +969,16 @@ ${p.id === 'cina-cina' ? `
     </a>
   </p>
 ` : ''}
+  ${p.id === 'sombra-de-toro' ? `
+  <p class="editorial-note">
+    <strong>Fuente científica:</strong>
+    <a href="https://editorial.unc.edu.ar/"
+       target="_blank" rel="noopener noreferrer">
+      Flora de la Provincia de Córdoba (2025).
+      Tomo V, pág. 261. Editorial UNC.
+    </a>
+  </p>
+` : ''}
     <p class="editorial-note">
       Fotografías: consultar los créditos y licencias en la ficha completa.
     </p>
@@ -949,6 +991,7 @@ ${p.id === 'cina-cina' ? `
 }
 function collaborationMarkup(p) {
 const pendingPhotos = [
+  'sombra-de-toro',  
   'cina-cina',
   'molle',
   'moradillo',
