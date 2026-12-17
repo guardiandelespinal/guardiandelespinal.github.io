@@ -385,5 +385,37 @@ fruit: 'Fruto esférico de tipo drupa, de color violáceo y aproximadamente 5 mm
       ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
       ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
     ]
+   },
+  {
+    id: 'quebracho-blanco',
+    common: 'Quebracho blanco',
+    scientific: 'Aspidosperma quebracho-blanco Schltdl.',
+    type: 'Árbol',
+
+    region: 'Especie nativa de Argentina, Bolivia, Brasil, Paraguay y Uruguay. En Córdoba habita en distintas regiones, entre ellas las Sierras del Sur, la Llanura Chaqueña y la Pampa Medanosa. Es común en bosques secos. Su presencia específica dentro de la Reserva Chocancharava requiere confirmación mediante registros locales.',
+
+    description: 'Árbol de hasta 20 metros de altura, perteneciente a la familia Apocynaceae. Presenta corteza gruesa y grisácea. Sus hojas son estrechas, coriáceas, de 3 a 5 cm de longitud, generalmente agrupadas de a tres y terminadas en una espina robusta. También se conoce como quebracho blanco llorón.',
+
+    flower: 'Flores pequeñas, blancas y fragantes, agrupadas en inflorescencias con numerosas flores.',
+
+    fruit: 'Frutos de tipo folículo, leñosos y gruesos, de 7 a 12 cm de longitud. Contienen numerosas semillas redondeadas, de 4 a 5 cm, rodeadas por un ala membranosa que facilita su dispersión por el viento.',
+
+    uses: 'Es una especie aprovechada tradicionalmente por su madera. También se registran usos en la medicina popular. Estos conocimientos forman parte del patrimonio cultural y no constituyen recomendaciones terapéuticas. No se recomienda su consumo ni su utilización en preparados caseros.',
+
+    culture: 'El quebracho blanco forma parte del patrimonio natural y cultural de los bosques cordobeses. Los relatos, registros y experiencias de nuestra comunidad sobre esta especie quedan abiertos a futuras incorporaciones.',
+
+    ecology: 'Es una especie característica de los bosques secos chaqueños. Forma parte de la estructura del monte nativo y sus semillas aladas favorecen la dispersión natural mediante el viento.',
+
+    didYouKnow: 'Las semillas del quebracho blanco poseen un ala muy delgada que les permite desplazarse con el viento. Este mecanismo natural de dispersión se denomina anemocoria.',
+
+    challengePrimary: 'Observá las hojas y las semillas del quebracho blanco. Dibujá una semilla con su ala e imaginá cómo puede viajar con el viento.',
+
+    challengeSecondary: 'Investigá qué es la anemocoria y compará la dispersión de las semillas del quebracho blanco con la dispersión mediante animales que presentan otras especies de nuestro herbario.',
+
+    sources: [
+      ['Flora de la Provincia de Córdoba (2025) - Tomo I, pág. 616 - Editorial UNC', 'https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-i-ebook/'],
+      ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
+      ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
+    ]
   }
 ];
