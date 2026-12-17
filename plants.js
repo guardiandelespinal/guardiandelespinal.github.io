@@ -353,5 +353,37 @@ fruit: 'Fruto esférico de tipo drupa, de color violáceo y aproximadamente 5 mm
       ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
       ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
     ]
-   }
-]
+  },
+  {
+    id: 'sombra-de-toro',
+    common: 'Sombra de toro',
+    scientific: 'Jodina rhombifolia (Hook. & Arn.) Reissek subsp. rhombifolia',
+    type: 'Árbol',
+
+    region: 'Especie nativa de Argentina, Brasil, Paraguay y Uruguay. En Córdoba es común y habita en las Sierras del Sur, Pampa Loéssica Alta, Pampa Loéssica Plana y Llanura Chaqueña. Su presencia específica en la Reserva Chocancharava requiere confirmación mediante registros locales.',
+
+    description: 'Arbusto o árbol pequeño de 2 a 4 metros de altura, perteneciente a la familia Santalaceae. Presenta hojas simples, alternas, romboidales, de consistencia coriácea, sin pelos y con espinas en sus ángulos. También se conoce como peje, quebrachillo flojo o quinchilín.',
+
+    flower: 'Flores pequeñas, verdosas, agrupadas en conjuntos axilares de 7 a 8 flores. Cada flor presenta estructuras reproductivas masculinas y femeninas.',
+
+    fruit: 'Fruto globoso y rugoso, dividido en cinco segmentos que se desprenden al madurar.',
+
+    uses: 'Se registran usos medicinales tradicionales relacionados con el resfriado y trastornos digestivos. Estos conocimientos forman parte del patrimonio cultural y no constituyen recomendaciones terapéuticas.',
+
+    culture: 'La sombra de toro forma parte del patrimonio vegetal cordobés. Sus diferentes nombres populares reflejan la diversidad cultural de las regiones donde habita. Los saberes de nuestra comunidad quedan abiertos a futuras incorporaciones.',
+
+    ecology: 'Es una planta hemiparásita de raíces. Realiza fotosíntesis, pero también obtiene agua y nutrientes minerales mediante conexiones con las raíces de otras plantas.',
+
+    didYouKnow: 'La sombra de toro establece relaciones con otras plantas debajo del suelo. Aunque produce su propio alimento mediante la fotosíntesis, obtiene parte de sus recursos a través de las raíces de otras especies.',
+
+    challengePrimary: 'Observá la forma de sus hojas sin tocarlas. ¿A qué figura geométrica se parecen? Dibujá una hoja y señalá dónde se encuentran sus espinas.',
+
+    challengeSecondary: 'Investigá qué diferencias existen entre una planta parásita y una hemiparásita. ¿Qué función cumple la fotosíntesis en la sombra de toro?',
+
+    sources: [
+      ['Flora de la Provincia de Córdoba (2025) - Tomo V, pág. 261 - Editorial UNC', 'https://editorial.unc.edu.ar/'],
+      ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
+      ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
+    ]
+  }
+];
