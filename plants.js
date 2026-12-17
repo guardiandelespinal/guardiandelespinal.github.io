@@ -417,5 +417,37 @@ fruit: 'Fruto esférico de tipo drupa, de color violáceo y aproximadamente 5 mm
       ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
       ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
     ]
+  },
+  {
+    id: 'lagana-de-perro',
+    common: 'Lagaña de perro',
+    scientific: 'Erythrostemon gilliesii (Wall. ex Hook.) Klotzsch',
+    type: 'Arbusto',
+
+    region: 'Especie nativa de Argentina, Chile y Uruguay. Es muy abundante en Córdoba. Su presencia específica en la Reserva Chocancharava todavía requiere confirmación mediante registros locales.',
+
+    description: 'Arbusto de 0,5 a 3 metros de altura, perteneciente a la familia Fabaceae. Presenta hojas compuestas, bipinnadas, de 6,5 a 18,5 cm de longitud. Sus sinónimos botánicos incluyen Caesalpinia gilliesii y Poinciana gilliesii.',
+
+    flower: 'Flores de color amarillo pálido con largos estambres rojos que sobresalen de los pétalos. Su polinización se relaciona con mariposas de la familia Sphingidae.',
+
+    fruit: 'Fruto de tipo legumbre, ligeramente curvado, de 7 a 11 cm de longitud. Contiene semillas ovoides, aplanadas y de color castaño oliváceo. Al madurar, el fruto se abre y dispersa sus semillas.',
+
+    uses: 'Se registran usos tradicionales ornamentales, tintóreos y medicinales. Es una planta tóxica, por lo que no se recomienda su consumo ni su utilización en preparados caseros.',
+
+    culture: 'También se conoce con los nombres populares de mal de ojos, algarrobilla y barba de chivo. Estos nombres reflejan la diversidad cultural de las regiones donde habita. Los saberes de nuestra comunidad quedan abiertos a futuras incorporaciones.',
+
+    ecology: 'Sus flores establecen relaciones con insectos polinizadores, especialmente mariposas de la familia Sphingidae. La dispersión de sus semillas mediante mecanismos propios de la planta se denomina autocoria.',
+
+    didYouKnow: 'A diferencia del quebracho blanco, que dispersa sus semillas mediante el viento, la lagaña de perro posee frutos que se abren bruscamente al madurar y expulsan sus semillas. Este mecanismo se denomina autocoria.',
+
+    challengePrimary: 'Observá las flores sin tocarlas. Dibujá sus pétalos amarillos y sus largos estambres rojos. ¿Qué características te permiten reconocer esta especie?',
+
+    challengeSecondary: 'Investigá qué son la esfingofilia y la autocoria. Compará la dispersión de las semillas de la lagaña de perro con la del quebracho blanco.',
+
+    sources: [
+      ['Flora de la Provincia de Córdoba (2025) - Tomo III, pág. 525 - Editorial UNC', 'https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-iii-ebook/'],
+      ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
+      ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
+    ]
   }
 ];
