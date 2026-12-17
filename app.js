@@ -793,6 +793,53 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
 
     </section>
     ` : ''}
+ ${['moradillo', 'molle'].includes(p.id) ? `
+<section class="detail-section">
+  <h3>Moradillo y molle de beber: parecidos, pero diferentes</h3>
+
+  <p>Ambas especies pertenecen a la familia Anacardiaceae y forman parte de nuestra flora nativa. Sin embargo, presentan características que nos permiten diferenciarlas.</p>
+
+  <div class="quick-photo-grid">
+
+    <article class="fact">
+      <h4>Moradillo</h4>
+      <p><em>Schinus fasciculatus</em></p>
+      <p><strong>Porte:</strong> arbusto o árbol de hasta 8 metros.</p>
+      <p><strong>Hojas:</strong> simples, de formas variables, con bordes lisos, dentados o lobulados.</p>
+      <p><strong>Ramas:</strong> frecuentemente terminadas en espinas.</p>
+      <p><strong>Flores:</strong> pequeñas, agrupadas en racimos.</p>
+      <p><strong>Frutos:</strong> esféricos, de color violáceo al madurar.</p>
+    </article>
+
+    <article class="fact">
+      <h4>Molle de beber</h4>
+      <p><em>Lithraea molleoides</em></p>
+      <p><strong>Porte:</strong> árbol.</p>
+      <p><strong>Hojas:</strong> generalmente compuestas, con 3 a 7 folíolos de bordes lisos.</p>
+      <p><strong>Ramas:</strong> sin espinas.</p>
+      <p><strong>Flores:</strong> pequeñas, agrupadas en panículas.</p>
+      <p><strong>Frutos:</strong> redondeados, blanquecinos o blanco-verdosos.</p>
+    </article>
+
+  </div>
+
+  <p><strong>Para aprender y explorar:</strong> observá las hojas, las ramas y los frutos. ¿Qué características te permiten distinguir ambas especies?</p>
+
+  <p class="notice"><strong>Importante:</strong> el contacto con el molle de beber puede provocar reacciones cutáneas. Observá las plantas sin manipularlas.</p>
+
+  <p class="editorial-note">Fotografías comparativas pendientes de incorporación.</p>
+
+  <p class="editorial-note">
+    <strong>Fuente científica:</strong>
+    <a href="https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-i-ebook/"
+       target="_blank" rel="noopener noreferrer">
+      Flora de la Provincia de Córdoba (2025).
+      Tomo I, págs. 534-535 y 542. Editorial UNC.
+    </a>
+  </p>
+
+</section>
+` : ''}
  ${p.id === 'tala' ? `
     <section class="detail-section">
       <h3>No todos los talas son iguales</h3>
