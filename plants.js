@@ -91,30 +91,29 @@ const plants = [
   {
     id: 'molle',
   common: 'Molle de beber',
-  scientific: 'Lithraea molleoides',
+  scientific: 'Lithraea molleoides (Vell.) Engl.',
   type: 'Árbol',
 
-  region: 'Especie nativa de Sudamérica, registrada en Córdoba y característica de ambientes del Chaco Serrano. Su presencia específica en la Reserva Chocancharava todavía requiere confirmación mediante registros locales.',
+ region: 'Especie nativa de Sudamérica, registrada en Córdoba y característica de ambientes del Chaco Serrano. Su presencia específica en la Reserva Chocancharava todavía requiere confirmación mediante registros locales.',
 
-  description: 'Árbol mediano que puede alcanzar entre 3 y 8 metros de altura. Presenta copa globosa, densa y brillante, con ramas oscuras y tortuosas, generalmente sin espinas.',
+ description: 'Árbol de 3 a 8 metros de altura, con corteza pardo clara y ramas sin espinas. Sus hojas son generalmente compuestas, imparipinnadas, con 3 a 7 folíolos, aunque raramente pueden ser simples. Las hojas miden entre 8 y 10 cm de longitud y presentan un raquis alado. Los folíolos tienen bordes enteros y formas elípticas u oblongas. Pertenece a la familia Anacardiaceae. Su sinónimo botánico es Schinus molleoides Vell.',
 
-  flower: 'Flores pequeñas, amarillentas, agrupadas en racimos compuestos o panículas axilares. Puede presentar flores masculinas y femeninas en ejemplares diferentes.',
+ flower: 'Flores pequeñas, de color amarillo verdoso, agrupadas en panículas terminales o axilares de 5 a 7 cm de longitud. Presenta flores estaminadas (masculinas) y pistiladas (femeninas).',
 
-  fruit: 'Fruto globoso tipo drupa, de aproximadamente 6 a 8 mm. Tiene una cubierta blanquecina o translúcida que permite observar la pulpa oscura, carnosa y de sabor dulce y picante.',
-
+ fruit: 'Fruto de tipo drupa, redondeado y ligeramente comprimido lateralmente, de aproximadamente 5 mm de longitud. Presenta una cubierta externa blanquecina o blanco verdosa, de consistencia semejante al papel, y contiene una sola semilla.',
   uses: 'Los frutos cuentan con usos alimentarios tradicionales: se emplean para preparar arrope y una bebida fermentada conocida como aloja de molle. La planta puede provocar reacciones alérgicas; no se recomienda manipularla ni utilizarla en preparados caseros.',
 
   culture: 'El nombre “molle de beber” se relaciona con el aprovechamiento tradicional de sus frutos en bebidas regionales. Estos saberes forman parte de la memoria cultural de distintas comunidades.',
 
-  ecology: 'Es una especie característica del bosque serrano y puede alcanzar importancia en los ambientes del Chaco Serrano. Forma parte de la estructura del bosque y de sus comunidades vegetales.',
-
+  ecology: 'Es una especie característica del bosque serrano cordobés. Su copa proporciona sombra y refugio a la fauna. Sus flores ofrecen recursos a los insectos y sus frutos sirven de alimento a animales que pueden contribuir a la dispersión de sus semillas.',
   didYouKnow: 'Sus frutos fueron aprovechados tradicionalmente para elaborar aloja de molle. Aunque se llama “molle”, no debe confundirse con otras especies que comparten ese nombre popular.',
 
-  challengePrimary: 'Observá las hojas sin arrancarlas: ¿podés reconocer los folíolos que forman cada hoja compuesta? ¿Cuántos encontrás?',
+  challengePrimary: 'Observá las hojas sin tocar la planta. ¿Podés reconocer los folíolos que forman cada hoja compuesta? ¿Cuántos encontrás? Comparalos con las hojas simples del moradillo.',
 
   challengeSecondary: '¿Por qué es importante conocer los posibles efectos alergénicos del molle de beber antes de realizar actividades de observación o recolección en el monte?',
 
   sources: [
+    ['Flora de la Provincia de Córdoba (2025) - Tomo I, págs. 534-535 - Editorial UNC', 'https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-i-ebook/'],
     ['Sistema de Información de Biodiversidad – Administración de Parques Nacionales: Lithraea molleoides', 'https://sib.gob.ar/index.php/especies/lithraea-molleoides'],
     ['Lozano, Aquino y Zapater (2022). Morfología comparativa en Lithraea (Anacardiaceae), aspectos vegetativos y reproductivos y distribución en Argentina. Lilloa 59(1). DOI: 10.30550/j.lil/2022.59.1/2022.04.06', 'https://doi.org/10.30550/j.lil/2022.59.1/2022.04.06'],
     ['Árboles y arbustos del Paseo del Bosque – Facultad de Ciencias Naturales y Museo, UNLP', 'https://ri.conicet.gov.ar/']]
