@@ -10,6 +10,7 @@ const byId = id => plants.find(p => p.id === id);
 
 // Fotografías publicadas en la raíz del repositorio.
 const plantPhotos = {
+  'cina-cina': 'cina-cina-arbol.jpg',
    'algarrobo-chileno': 'algarrobo-chileno-arbol.jpg',
    'algarrobo-negro': 'algarrobo-negro-arbol.jpg',
    'cucharero': 'cucharero-planta.jpg',
@@ -76,6 +77,37 @@ function sourceLinks(p) {
 
 // Contenido específico de las fichas rápidas.
 const quickDetails = {
+  'cina-cina': {
+    hero: 'cina-cina-arbol.jpg',
+    heroAlt: 'Cina cina (Parkinsonia aculeata)',
+    photos: [
+      {
+        image: 'cina-cina-hojas.jpg',
+        alt: 'Hojas de la cina cina',
+        title: 'Hojas',
+        description: 'Hojas compuestas, alargadas, con numerosos folíolos pequeños y separados entre sí.'
+      },
+      {
+        image: 'cina-cina-flores.jpg',
+        alt: 'Flores de la cina cina',
+        title: 'Flores',
+        description: 'Flores amarillas con manchas rojizas, agrupadas en racimos. Atraen insectos polinizadores.'
+      },
+      {
+        image: 'cina-cina-frutos.jpg',
+        alt: 'Frutos de la cina cina',
+        title: 'Frutos',
+        description: 'Vainas alargadas y cilíndricas, de color castaño cobrizo al madurar, con estrechamientos entre las semillas.'
+      },
+      {
+        image: 'cina-cina-ramas.jpg',
+        alt: 'Ramas y espinas de la cina cina',
+        title: 'Ramas y espinas',
+        description: 'Ramas verdes, lisas y flexuosas, con tres espinas por nudo. Observalas sin tocarlas.'
+      }
+    ],
+    didYouKnow: 'Las ramas verdes de la cina cina pueden realizar fotosíntesis, incluso cuando pierde parte de sus hojas. Esta característica contribuye a su adaptación a ambientes secos.'
+  },
  'moradillo': {
   hero: 'moradillo-planta.jpg',
   heroAlt: 'Moradillo (Schinus fasciculatus)',
@@ -895,6 +927,16 @@ ${['moradillo', 'molle'].includes(p.id) ? `
     </a>
   </p>
 ` : ''}
+${p.id === 'cina-cina' ? `
+  <p class="editorial-note">
+    <strong>Fuente científica:</strong>
+    <a href="https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-iii-ebook/"
+       target="_blank" rel="noopener noreferrer">
+      Flora de la Provincia de Córdoba (2025).
+      Tomo III, pág. 545. Editorial UNC.
+    </a>
+  </p>
+` : ''}
     <p class="editorial-note">
       Fotografías: consultar los créditos y licencias en la ficha completa.
     </p>
@@ -906,7 +948,8 @@ ${['moradillo', 'molle'].includes(p.id) ? `
   window.scrollTo({top: 0, behavior: 'smooth'});
 }
 function collaborationMarkup(p) {
- const pendingPhotos = [
+const pendingPhotos = [
+  'cina-cina',
   'molle',
   'moradillo',
   'tala',
