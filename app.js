@@ -506,28 +506,28 @@ const quickDetails = {
         image: 'molle-hojas.jpg',
         alt: 'Hojas del molle',
         title: 'Hojas',
-        description: 'Hojas simples, alternas y de aspecto brillante.'
+      description: 'Hojas generalmente compuestas, con 3 a 7 folíolos de bordes lisos y un eje central alado.',
       },
       {
         image: '',
         alt: 'Flores del molle',
         title: 'Flores',
-        description: 'Fotografía pendiente. Sus flores son pequeñas y se agrupan en inflorescencias.'
+       description: 'Flores pequeñas, de color amarillo verdoso, agrupadas en inflorescencias ramificadas llamadas panículas.',
       },
       {
         image: 'molle-frutos.jpg',
         alt: 'Frutos del molle',
         title: 'Frutos',
-        description: 'Produce frutos redondeados, tipo drupa.'
+        description: 'Frutos redondeados de aproximadamente 5 mm, de color blanquecino o blanco verdoso, con una sola semilla.',
       },
       {
         image: '',
         alt: 'Tronco y corteza del molle',
         title: 'Tronco y corteza',
-        description: 'Fotografía pendiente. Observá el aspecto de sus ramas y corteza.'
+       description: 'Corteza de color pardo claro y ramas sin espinas, una característica que ayuda a diferenciarlo del moradillo.'
       }
     ],
-    didYouKnow: 'En distintas regiones se aprovechan tradicionalmente sus frutos para preparar arrope y bebidas fermentadas. El contacto con la planta puede provocar reacciones en personas sensibles.'
+   didYouKnow: 'El nombre molle de beber se relaciona con la elaboración tradicional de una bebida fermentada llamada aloja de molle. Este saber forma parte de nuestra memoria cultural. La planta puede provocar reacciones cutáneas, por lo que debemos observarla sin tocarla.'
   }
 };
 
@@ -885,13 +885,13 @@ ${collaborationMarkup(p)}
     <button class="button-link" id="show-full-detail" type="button">
       Conocé más sobre esta especie →
     </button>
-${p.id === 'moradillo' ? `
+${['moradillo', 'molle'].includes(p.id) ? `
   <p class="editorial-note">
     <strong>Fuente científica:</strong>
     <a href="https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-i-ebook/"
        target="_blank" rel="noopener noreferrer">
       Flora de la Provincia de Córdoba (2025).
-      Tomo I, pág. 542. Editorial UNC.
+      Tomo I, ${p.id === 'moradillo' ? 'pág. 542' : 'págs. 534-535'}. Editorial UNC.
     </a>
   </p>
 ` : ''}
@@ -907,7 +907,7 @@ ${p.id === 'moradillo' ? `
 }
 function collaborationMarkup(p) {
   const pendingPhotos = [
-    'moradillo',
+    'molle',
     'tala',
     'peperina',
     'tabaquillo',
