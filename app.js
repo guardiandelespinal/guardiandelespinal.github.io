@@ -906,17 +906,18 @@ ${['moradillo', 'molle'].includes(p.id) ? `
   window.scrollTo({top: 0, behavior: 'smooth'});
 }
 function collaborationMarkup(p) {
-  const pendingPhotos = [
-    'molle',
-    'tala',
-    'peperina',
-    'tabaquillo',
-    'mistol',
-    'pasionaria',
-    'piquillin',
-    'cucharero',
-    'algarrobo-negro'
-  ];
+ const pendingPhotos = [
+  'molle',
+  'moradillo',
+  'tala',
+  'peperina',
+  'tabaquillo',
+  'mistol',
+  'pasionaria',
+  'piquillin',
+  'cucharero',
+  'algarrobo-negro'
+];
 
   if (!pendingPhotos.includes(p.id)) return '';
 
