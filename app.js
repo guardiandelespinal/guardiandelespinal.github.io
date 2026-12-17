@@ -10,6 +10,7 @@ const byId = id => plants.find(p => p.id === id);
 
 // Fotografías publicadas en la raíz del repositorio.
 const plantPhotos = {
+   'tusca': 'tusca-arbol.jpg',
    'lagana-de-perro': 'lagana-de-perro-planta.jpg',
   'quebracho-blanco': 'quebracho-blanco-arbol.jpg',
   'sombra-de-toro': 'sombra-de-toro-arbol.jpg',
@@ -80,7 +81,38 @@ function sourceLinks(p) {
 
 // Contenido específico de las fichas rápidas.
 const quickDetails = {
-'lagana-de-perro': {
+'tusca': {
+    hero: 'tusca-arbol.jpg',
+    heroAlt: 'Tusca (Vachellia aroma)',
+    photos: [
+      {
+        image: 'tusca-hojas.jpg',
+        alt: 'Hojas de la tusca',
+        title: 'Hojas',
+        description: 'Hojas compuestas, bipinnadas, con numerosos folíolos pequeños.'
+      },
+      {
+        image: 'tusca-flores.jpg',
+        alt: 'Flores de la tusca',
+        title: 'Flores',
+        description: 'Flores amarillas y perfumadas, agrupadas en cabezuelas globosas, semejantes a las del espinillo.'
+      },
+      {
+        image: 'tusca-frutos.jpg',
+        alt: 'Frutos de la tusca',
+        title: 'Frutos',
+        description: 'Vainas alargadas que presentan estrechamientos entre las semillas, semejantes a un collar de cuentas.'
+      },
+      {
+        image: 'tusca-ramas.jpg',
+        alt: 'Ramas y espinas de la tusca',
+        title: 'Ramas y espinas',
+        description: 'Ramas con espinas de color castaño-rojizo o blanquecino. Observalas sin tocarlas.'
+      }
+    ],
+    didYouKnow: 'La tusca y el espinillo tienen flores amarillas muy parecidas. Una de las mejores formas de diferenciarlos es observar sus frutos. Los de la tusca presentan estrechamientos entre las semillas.'
+  },
+   'lagana-de-perro': {
     hero: 'lagana-de-perro-planta.jpg',
     heroAlt: 'Lagaña de perro (Erythrostemon gilliesii)',
     photos: [
@@ -921,6 +953,52 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
 
     </section>
     ` : ''}
+ ${['tusca', 'espinillo'].includes(p.id) ? `
+  <section class="detail-section">
+    <h3>Tusca y espinillo: parecidos, pero diferentes</h3>
+
+    <p>Ambas especies pertenecen a la familia Fabaceae y al género Vachellia. Sus flores amarillas son muy parecidas, pero existen características botánicas que nos permiten diferenciarlas.</p>
+
+    <div class="quick-photo-grid">
+
+      <article class="fact">
+        <h4>Tusca</h4>
+        <p><em>Vachellia aroma</em></p>
+        <p><strong>Porte:</strong> árbol o arbusto de 1 a 6 metros.</p>
+        <p><strong>Hojas:</strong> compuestas, bipinnadas, con numerosos folíolos pequeños.</p>
+        <p><strong>Espinas:</strong> castaño-rojizas o blanquecinas.</p>
+        <p><strong>Flores:</strong> amarillas, perfumadas y agrupadas en cabezuelas globosas.</p>
+        <p><strong>Frutos:</strong> vainas alargadas con estrechamientos entre las semillas, semejantes a un collar de cuentas.</p>
+      </article>
+
+      <article class="fact">
+        <h4>Espinillo</h4>
+        <p><em>Vachellia caven</em></p>
+        <p><strong>Porte:</strong> árbol o arbusto.</p>
+        <p><strong>Hojas:</strong> compuestas, bipinnadas, con pequeños folíolos.</p>
+        <p><strong>Espinas:</strong> rectas y generalmente dispuestas de a pares.</p>
+        <p><strong>Flores:</strong> amarillas, perfumadas y agrupadas en cabezuelas globosas.</p>
+        <p><strong>Frutos:</strong> vainas gruesas y leñosas, sin los estrechamientos marcados de la tusca.</p>
+      </article>
+
+    </div>
+
+    <p><strong>Para aprender y explorar:</strong> observá los frutos de ambas especies. ¿Cuál se parece a un collar de cuentas? ¿Cuál presenta una vaina gruesa y leñosa?</p>
+
+    <p class="editorial-note">Observá las plantas sin manipular sus espinas. Para identificar correctamente una especie es importante considerar varias características botánicas.</p>
+
+    <p class="editorial-note">Fotografías comparativas pendientes de incorporación.</p>
+
+    <p class="editorial-note">
+      <strong>Fuente científica:</strong>
+      <a href="https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-iii-ebook/"
+         target="_blank" rel="noopener noreferrer">
+        Flora de la Provincia de Córdoba (2025). Tomo III, págs. 592 y 594. Editorial UNC.
+      </a>
+    </p>
+
+  </section>
+` : ''}
  ${['moradillo', 'molle'].includes(p.id) ? `
 <section class="detail-section">
   <h3>Moradillo y molle de beber: parecidos, pero diferentes</h3>
@@ -1063,6 +1141,16 @@ ${p.id === 'cina-cina' ? `
     </a>
   </p>
 ` : ''}
+   ${p.id === 'tusca' ? `
+  <p class="editorial-note">
+    <strong>Fuente científica:</strong>
+    <a href="https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-iii-ebook/"
+       target="_blank" rel="noopener noreferrer">
+      Flora de la Provincia de Córdoba (2025).
+      Tomo III, pág. 592. Editorial UNC.
+    </a>
+  </p>
+` : ''}
     <p class="editorial-note">
       Fotografías: consultar los créditos y licencias en la ficha completa.
     </p>
@@ -1075,6 +1163,7 @@ ${p.id === 'cina-cina' ? `
 }
 function collaborationMarkup(p) {
 const pendingPhotos = [
+   'tusca',
   'lagana-de-perro',
   'quebracho-blanco',
   'sombra-de-toro',  
