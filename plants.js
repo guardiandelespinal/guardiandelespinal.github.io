@@ -481,5 +481,37 @@ fruit: 'Fruto esférico de tipo drupa, de color violáceo y aproximadamente 5 mm
       ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
       ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
     ]
+   },
+  {
+    id: 'espinillo-bravo',
+    common: 'Espinillo bravo',
+    scientific: 'Vachellia astringens (Gillies ex Hook. & Arn.) Speg.',
+    type: 'Árbol',
+
+    region: 'Especie nativa de Argentina, presente en la provincia de Córdoba. Su presencia dentro de la Reserva Natural Corredor de Uso Múltiple Chocancharava requiere confirmación local.',
+
+    description: 'Árbol o arbusto de 3 a 6 metros de altura, excepcionalmente hasta 12 metros, perteneciente a la familia Fabaceae. Presenta ramas oscuras, de tonalidad castaño-violácea, y espinas cortas, cónicas y robustas, generalmente de 3 a 7 mm de longitud. Sus hojas son compuestas, bipinnadas, generalmente con 2 a 7 pares de pinnas y numerosos folíolos pequeños.',
+
+    flower: 'Flores amarillas, agrupadas en pequeñas cabezuelas globosas de hasta 1 cm de diámetro.',
+
+    fruit: 'Legumbres de 5 a 13 cm de longitud, rectas o curvadas, de sección rectangular. Presentan una superficie negro-rojiza, resinosa y con estrías oblicuas. No se abren espontáneamente al madurar.',
+
+    uses: 'Los usos tradicionales de esta especie quedan pendientes de documentación. No se recomienda consumir sus frutos ni otras partes de la planta.',
+
+    culture: 'Se conoce popularmente como espinillo bravo. En bibliografía botánica también aparece con el nombre científico Acacia atramentaria Benth. Los saberes y experiencias de nuestra comunidad quedan abiertos a futuras incorporaciones.',
+
+    ecology: 'Como integrante de la flora nativa, contribuye a la biodiversidad de los ambientes donde crece. Sus flores ofrecen recursos a los insectos polinizadores.',
+
+    didYouKnow: 'Aunque sus flores amarillas se parecen a las del espinillo común y la tusca, sus espinas cortas y robustas y sus frutos con estrías oblicuas ayudan a diferenciarlo.',
+
+    challengePrimary: 'Observá las fotografías de los frutos del espinillo bravo, la tusca y el espinillo común. Dibujá sus diferentes formas sin tocar las espinas.',
+
+    challengeSecondary: 'Investigá las diferencias entre Vachellia astringens, Vachellia aroma y Vachellia caven. Compará sus hojas, espinas y frutos, y elaborá una clave sencilla de identificación.',
+
+    sources: [
+      ['Flora de la Provincia de Córdoba (2025) - Tomo III, pág. 593 - Editorial UNC', 'https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-iii-ebook/'],
+      ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
+      ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
+    ]
   }
 ];
