@@ -1102,6 +1102,70 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
     <p class="editorial-note">Las fotografías comparativas se incorporarán una vez verificadas su identidad botánica, autoría y autorización de publicación.</p>
   </section>
 ` : ''}
+   ${p.id === 'achiras' ? `
+  <section class="detail-section">
+
+    <h3>Voces y saberes del Espinal</h3>
+
+    <h4>Doña Amanda — Memorias de nuestra tierra</h4>
+
+    <figure style="max-width:420px;margin:20px auto;text-align:center;">
+      <img src="dona-amanda.webp"
+           alt="Doña Amanda, vecina de la Reserva Chocancharava"
+           loading="lazy"
+           style="width:100%;height:auto;border-radius:12px;"
+           onerror="this.style.display='none'">
+
+      <figcaption>
+        Doña Amanda, guardiana de las historias y tradiciones de nuestra comunidad rural.
+      </figcaption>
+    </figure>
+
+    <p>Las plantas nativas no solamente forman parte de nuestro patrimonio natural, sino también de nuestras historias, leyendas y tradiciones.</p>
+
+    <p>Doña Amanda, propietaria de un campo lindero a la Reserva Natural Corredor de Uso Múltiple Chocancharava, comparte con nosotros las historias que aprendió de su madre y las enseñanzas de su abuela María.</p>
+
+    <h4>La leyenda de las achiras</h4>
+
+    <p>Según la leyenda que nos transmite doña Amanda, ante la llegada de los españoles, los habitantes originarios pidieron a su dios que los transformara en plantas para evitar ser sometidos y despojados de sus riquezas.</p>
+
+    <p>Cuando llegaron los colonizadores, encontraron una gran cantidad de achiras, pero ninguna persona. Una historia que nos invita a reflexionar sobre la libertad, la resistencia y el arraigo a la tierra.</p>
+
+    <h4>La leyenda del palmar</h4>
+
+    <p>Doña Amanda también recuerda una leyenda en la que las palmeras representan familias que fueron transformadas en plantas para permanecer en su territorio. Sus diferentes alturas representan al padre, la madre y los hijos.</p>
+
+    <h4>Escuchá su testimonio original</h4>
+
+    <audio controls preload="none" style="width:100%;max-width:600px;">
+      <source src="dona-amanda-achira.mp3" type="audio/mpeg">
+      Tu navegador no permite reproducir este audio.
+    </audio>
+
+    <p>En este testimonio podrás escuchar las leyendas de las achiras y del palmar, los recuerdos de su infancia, las historias de su madre y las enseñanzas de su abuela María sobre la vida en el campo.</p>
+
+    <h4>Saberes que pasan de generación en generación</h4>
+
+    <p>Los recuerdos de doña Amanda nos permiten reconocer la importancia de la transmisión oral de los conocimientos, las costumbres rurales y el vínculo de las personas con la naturaleza.</p>
+
+    <p>Desde Guardianes del Espinal buscamos recuperar, valorar y preservar estos saberes comunitarios para transmitirlos a las nuevas generaciones.</p>
+
+    <h4>Actividad para primaria</h4>
+
+    <p>Escuchá la leyenda de las achiras y realizá un dibujo que represente la historia. Preguntales a tus familiares si conocen otras leyendas sobre plantas nativas.</p>
+
+    <h4>Actividad para secundaria</h4>
+
+    <p>Reflexioná sobre la importancia de la tradición oral, la identidad cultural y el arraigo al territorio. Investigá cómo las comunidades transmiten sus conocimientos de generación en generación y diferenciá una leyenda de una explicación científica.</p>
+
+    <p class="editorial-note">Las leyendas aquí compartidas forman parte de la tradición oral y no se presentan como hechos históricos comprobados ni como explicaciones científicas.</p>
+
+    <p><strong>Agradecimiento:</strong> A doña Amanda, por compartir generosamente su voz, sus recuerdos y los saberes de su familia con Guardianes del Espinal.</p>
+
+    <p class="editorial-note">Testimonio oral y fotografía publicados con autorización de doña Amanda.</p>
+
+  </section>
+` : ''}
    ${['espinillo', 'tusca', 'espinillo-bravo'].includes(p.id) ? `
       <section class="detail-section">
         <h3>No todos los espinillos son iguales</h3>
