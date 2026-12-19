@@ -1355,6 +1355,7 @@ ${p.id === 'cina-cina' ? `
 }
 function collaborationMarkup(p) {
 const pendingPhotos = [
+     'achiras',
  'espinillo-bravo',
     'tusca',
   'lagana-de-perro',
