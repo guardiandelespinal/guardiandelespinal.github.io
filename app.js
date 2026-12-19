@@ -993,7 +993,7 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
 
         <h4>1. Porte y aspecto general</h4>
 
-        <div class="quick-photo-grid">
+        <div class="quick-photo-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));">
           <article class="fact">
             <h4>Espinillo</h4>
             <p><em>Vachellia caven</em></p>
@@ -1018,7 +1018,7 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
 
         <h4>2. Hojas</h4>
 
-        <div class="quick-photo-grid">
+      <div class="quick-photo-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));">
           <article class="fact">
             <h4>Espinillo</h4>
             <p>Fotografía pendiente.</p>
@@ -1040,7 +1040,7 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
 
         <h4>3. Flores</h4>
 
-        <div class="quick-photo-grid">
+       <div class="quick-photo-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));">
           <article class="fact">
             <h4>Espinillo</h4>
             <p>Fotografía pendiente.</p>
@@ -1062,7 +1062,7 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
 
         <h4>4. Ramas y espinas</h4>
 
-        <div class="quick-photo-grid">
+       <div class="quick-photo-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));">
           <article class="fact">
             <h4>Espinillo</h4>
             <p>Fotografía pendiente.</p>
@@ -1084,7 +1084,7 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
 
         <h4>5. Frutos maduros</h4>
 
-        <div class="quick-photo-grid">
+        <div class="quick-photo-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));">
           <article class="fact">
             <h4>Espinillo</h4>
             <p>Fotografía pendiente.</p>
@@ -1106,7 +1106,7 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
 
         <h4>6. Detalle de la superficie del fruto</h4>
 
-        <div class="quick-photo-grid">
+       <div class="quick-photo-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));">
           <article class="fact">
             <h4>Espinillo</h4>
             <p>Fotografía pendiente.</p>
