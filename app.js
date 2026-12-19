@@ -10,6 +10,7 @@ const byId = id => plants.find(p => p.id === id);
 
 // Fotografías publicadas en la raíz del repositorio.
 const plantPhotos = {
+   'achiras': 'achiras-planta.jpg',
    'tusca': 'tusca-arbol.jpg',
    'lagana-de-perro': 'lagana-de-perro-planta.jpg',
   'quebracho-blanco': 'quebracho-blanco-arbol.jpg',
