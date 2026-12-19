@@ -27,7 +27,8 @@ const plantPhotos = {
   'molle': 'Molle_Lithraea_molleoides.jpg',
   'peperina': 'Peperina_Minthostachys_verticillata.jpg',
   'tabaquillo': 'Polylepis_Australis.jpg',
-  'moradillo': 'moradillo-planta.jpg'
+  'moradillo': 'moradillo-planta.jpg',
+    'espinillo-bravo': 'espinillo-bravo-arbol.jpg'
 };
 
 const photoMarkup = (p, detail = false) => {
@@ -81,7 +82,38 @@ function sourceLinks(p) {
 
 // Contenido específico de las fichas rápidas.
 const quickDetails = {
-'tusca': {
+ 'espinillo-bravo': {
+    hero: 'espinillo-bravo-arbol.jpg',
+    heroAlt: 'Espinillo bravo (Vachellia astringens)',
+    photos: [
+      {
+        image: 'espinillo-bravo-hojas.jpg',
+        alt: 'Hojas del espinillo bravo',
+        title: 'Hojas',
+        description: 'Hojas compuestas, bipinnadas, generalmente con 2 a 7 pares de pinnas y numerosos folíolos pequeños.'
+      },
+      {
+        image: 'espinillo-bravo-flores.jpg',
+        alt: 'Flores del espinillo bravo',
+        title: 'Flores',
+        description: 'Flores amarillas agrupadas en pequeñas cabezuelas globosas de hasta 1 cm de diámetro.'
+      },
+      {
+        image: 'espinillo-bravo-frutos.jpg',
+        alt: 'Frutos del espinillo bravo',
+        title: 'Frutos',
+        description: 'Vainas de 5 a 13 cm de longitud, rectas o curvadas, de sección rectangular y superficie negro-rojiza con estrías oblicuas.'
+      },
+      {
+        image: 'espinillo-bravo-ramas.jpg',
+        alt: 'Ramas y espinas del espinillo bravo',
+        title: 'Ramas y espinas',
+        description: 'Ramas oscuras, castaño-violáceas, con espinas cortas, cónicas y robustas, generalmente de 3 a 7 mm de longitud.'
+      }
+    ],
+    didYouKnow: 'Las espinas cortas y robustas y las estrías oblicuas de sus frutos son características que ayudan a distinguirlo del espinillo común y de la tusca.'
+  },
+   'tusca': {
     hero: 'tusca-arbol.jpg',
     heroAlt: 'Tusca (Vachellia aroma)',
     photos: [
@@ -953,52 +985,170 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
 
     </section>
     ` : ''}
- ${['tusca', 'espinillo'].includes(p.id) ? `
-  <section class="detail-section">
-    <h3>Tusca y espinillo: parecidos, pero diferentes</h3>
+   ${['espinillo', 'tusca', 'espinillo-bravo'].includes(p.id) ? `
+      <section class="detail-section">
+        <h3>No todos los espinillos son iguales</h3>
 
-    <p>Ambas especies pertenecen a la familia Fabaceae y al género Vachellia. Sus flores amarillas son muy parecidas, pero existen características botánicas que nos permiten diferenciarlas.</p>
+        <p>El espinillo común, la tusca y el espinillo bravo pertenecen a la familia Fabaceae y al género Vachellia. Aunque sus flores amarillas son muy parecidas, sus hojas, espinas y frutos presentan diferencias que nos ayudan a reconocerlos.</p>
 
-    <div class="quick-photo-grid">
+        <h4>1. Porte y aspecto general</h4>
 
-      <article class="fact">
-        <h4>Tusca</h4>
-        <p><em>Vachellia aroma</em></p>
-        <p><strong>Porte:</strong> árbol o arbusto de 1 a 6 metros.</p>
-        <p><strong>Hojas:</strong> compuestas, bipinnadas, con numerosos folíolos pequeños.</p>
-        <p><strong>Espinas:</strong> castaño-rojizas o blanquecinas.</p>
-        <p><strong>Flores:</strong> amarillas, perfumadas y agrupadas en cabezuelas globosas.</p>
-        <p><strong>Frutos:</strong> vainas alargadas con estrechamientos entre las semillas, semejantes a un collar de cuentas.</p>
-      </article>
+        <div class="quick-photo-grid">
+          <article class="fact">
+            <h4>Espinillo</h4>
+            <p><em>Vachellia caven</em></p>
+            <p>Fotografía pendiente.</p>
+            <p>Árbol o arbusto, generalmente de 2 a 5 metros de altura.</p>
+          </article>
 
-      <article class="fact">
-        <h4>Espinillo</h4>
-        <p><em>Vachellia caven</em></p>
-        <p><strong>Porte:</strong> árbol o arbusto.</p>
-        <p><strong>Hojas:</strong> compuestas, bipinnadas, con pequeños folíolos.</p>
-        <p><strong>Espinas:</strong> rectas y generalmente dispuestas de a pares.</p>
-        <p><strong>Flores:</strong> amarillas, perfumadas y agrupadas en cabezuelas globosas.</p>
-        <p><strong>Frutos:</strong> vainas gruesas y leñosas, sin los estrechamientos marcados de la tusca.</p>
-      </article>
+          <article class="fact">
+            <h4>Tusca</h4>
+            <p><em>Vachellia aroma</em></p>
+            <p>Fotografía pendiente.</p>
+            <p>Árbol o arbusto de 1 a 6 metros de altura.</p>
+          </article>
 
-    </div>
+          <article class="fact">
+            <h4>Espinillo bravo</h4>
+            <p><em>Vachellia astringens</em></p>
+            <p>Fotografía pendiente.</p>
+            <p>Árbol o arbusto de 3 a 6 metros, excepcionalmente hasta 12 metros.</p>
+          </article>
+        </div>
 
-    <p><strong>Para aprender y explorar:</strong> observá los frutos de ambas especies. ¿Cuál se parece a un collar de cuentas? ¿Cuál presenta una vaina gruesa y leñosa?</p>
+        <h4>2. Hojas</h4>
 
-    <p class="editorial-note">Observá las plantas sin manipular sus espinas. Para identificar correctamente una especie es importante considerar varias características botánicas.</p>
+        <div class="quick-photo-grid">
+          <article class="fact">
+            <h4>Espinillo</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Hojas compuestas, bipinnadas, con pequeños folíolos.</p>
+          </article>
 
-    <p class="editorial-note">Fotografías comparativas pendientes de incorporación.</p>
+          <article class="fact">
+            <h4>Tusca</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Hojas bipinnadas con numerosos folíolos pequeños.</p>
+          </article>
 
-    <p class="editorial-note">
-      <strong>Fuente científica:</strong>
-      <a href="https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-iii-ebook/"
-         target="_blank" rel="noopener noreferrer">
-        Flora de la Provincia de Córdoba (2025). Tomo III, págs. 592 y 594. Editorial UNC.
-      </a>
-    </p>
+          <article class="fact">
+            <h4>Espinillo bravo</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Hojas bipinnadas, generalmente con 2 a 7 pares de pinnas y folíolos lineares muy pequeños.</p>
+          </article>
+        </div>
 
-  </section>
-` : ''}
+        <h4>3. Flores</h4>
+
+        <div class="quick-photo-grid">
+          <article class="fact">
+            <h4>Espinillo</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Flores amarillas y perfumadas, agrupadas en cabezuelas globosas.</p>
+          </article>
+
+          <article class="fact">
+            <h4>Tusca</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Flores amarillas y perfumadas, agrupadas en cabezuelas globosas.</p>
+          </article>
+
+          <article class="fact">
+            <h4>Espinillo bravo</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Flores amarillas agrupadas en cabezuelas de hasta 1 cm de diámetro.</p>
+          </article>
+        </div>
+
+        <h4>4. Ramas y espinas</h4>
+
+        <div class="quick-photo-grid">
+          <article class="fact">
+            <h4>Espinillo</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Espinas rectas, generalmente dispuestas de a pares.</p>
+          </article>
+
+          <article class="fact">
+            <h4>Tusca</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Espinas castaño-rojizas o blanquecinas.</p>
+          </article>
+
+          <article class="fact">
+            <h4>Espinillo bravo</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Ramas oscuras, castaño-violáceas, con espinas cónicas y robustas, generalmente de 3 a 7 mm.</p>
+          </article>
+        </div>
+
+        <h4>5. Frutos maduros</h4>
+
+        <div class="quick-photo-grid">
+          <article class="fact">
+            <h4>Espinillo</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Vainas gruesas, duras y leñosas.</p>
+          </article>
+
+          <article class="fact">
+            <h4>Tusca</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Vainas alargadas que pueden presentar estrechamientos entre las semillas, semejantes a un collar de cuentas.</p>
+          </article>
+
+          <article class="fact">
+            <h4>Espinillo bravo</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Vainas de 5 a 13 cm de longitud, rectas o curvadas, de sección rectangular.</p>
+          </article>
+        </div>
+
+        <h4>6. Detalle de la superficie del fruto</h4>
+
+        <div class="quick-photo-grid">
+          <article class="fact">
+            <h4>Espinillo</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Superficie dura y generalmente lisa.</p>
+          </article>
+
+          <article class="fact">
+            <h4>Tusca</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Superficie estriada, con posibles estrechamientos entre las semillas.</p>
+          </article>
+
+          <article class="fact">
+            <h4>Espinillo bravo</h4>
+            <p>Fotografía pendiente.</p>
+            <p>Superficie negro-rojiza, resinosa y con estrías oblicuas.</p>
+          </article>
+        </div>
+
+        <h4>Aprendemos observando</h4>
+
+        <p>Las flores de estas tres especies son muy similares. Por eso, para identificarlas correctamente, es importante observar también sus hojas, ramas, espinas y especialmente sus frutos.</p>
+
+        <p><strong>Desafío para primaria:</strong> dibujá los frutos de las tres especies y señalá sus diferencias.</p>
+
+        <p><strong>Desafío para secundaria:</strong> elaborá una clave de identificación utilizando la forma de los frutos, la superficie de las vainas y las características de las espinas.</p>
+
+        <p class="editorial-note">Observá las plantas sin dañar sus ramas, manipular sus espinas ni consumir sus frutos.</p>
+
+        <p class="editorial-note">Las fotografías comparativas se incorporarán progresivamente, previa verificación de la identidad botánica, autoría y autorización o licencia de publicación.</p>
+
+        <p class="editorial-note">
+          <strong>Fuente científica:</strong>
+          <a href="https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-iii-ebook/"
+             target="_blank" rel="noopener noreferrer">
+            Flora de la Provincia de Córdoba (2025).
+            Tomo III, págs. 592-594. Editorial UNC.
+          </a>
+        </p>
+
+      </section>
+    ` : ''}
  ${['moradillo', 'molle'].includes(p.id) ? `
 <section class="detail-section">
   <h3>Moradillo y molle de beber: parecidos, pero diferentes</h3>
@@ -1151,6 +1301,16 @@ ${p.id === 'cina-cina' ? `
     </a>
   </p>
 ` : ''}
+    ${p.id === 'espinillo-bravo' ? `
+      <p class="editorial-note">
+        <strong>Fuente científica:</strong>
+        <a href="https://editorial.unc.edu.ar/producto/flora-de-la-provincia-de-cordoba-tomo-iii-ebook/"
+           target="_blank" rel="noopener noreferrer">
+          Flora de la Provincia de Córdoba (2025).
+          Tomo III, pág. 593. Editorial UNC.
+        </a>
+      </p>
+    ` : ''}
     <p class="editorial-note">
       Fotografías: consultar los créditos y licencias en la ficha completa.
     </p>
@@ -1163,7 +1323,8 @@ ${p.id === 'cina-cina' ? `
 }
 function collaborationMarkup(p) {
 const pendingPhotos = [
-   'tusca',
+ 'espinillo-bravo',
+    'tusca',
   'lagana-de-perro',
   'quebracho-blanco',
   'sombra-de-toro',  
