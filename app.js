@@ -1110,7 +1110,7 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
     <h4>Doña Amanda — Memorias de nuestra tierra</h4>
 
     <figure style="max-width:420px;margin:20px auto;text-align:center;">
-      <img src="dona-amanda.webp"
+      <img src="dona-amanda.jpg"
            alt="Doña Amanda, vecina de la Reserva Chocancharava"
            loading="lazy"
            style="width:100%;height:auto;border-radius:12px;"
