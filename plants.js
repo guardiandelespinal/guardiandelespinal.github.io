@@ -513,5 +513,4 @@ fruit: 'Fruto esférico de tipo drupa, de color violáceo y aproximadamente 5 mm
       ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
       ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
     ]
-  }
-];
+ 
