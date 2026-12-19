@@ -513,4 +513,37 @@ fruit: 'Fruto esférico de tipo drupa, de color violáceo y aproximadamente 5 mm
       ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
       ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
     ]
- 
+  },
+  {
+    id: 'achiras',
+    common: 'Achiras',
+    scientific: 'Canna indica L. y Canna glauca L.',
+    type: 'Herbácea',
+
+    region: 'En la provincia de Córdoba se reconocen dos especies del género Canna: Canna indica y Canna glauca. Pertenecen a la familia Cannaceae. Su presencia dentro de la Reserva Natural Corredor de Uso Múltiple Chocancharava queda pendiente de confirmación.',
+
+    description: 'Hierbas perennes y vigorosas, con rizomas subterráneos gruesos, tallos erectos y hojas grandes. Canna indica presenta hojas anchas y ovaladas, mientras que Canna glauca posee hojas más angostas y alargadas, de color verde glauco.',
+
+    flower: 'Flores vistosas y asimétricas, agrupadas en inflorescencias. En Canna indica son rojas, anaranjadas o rosadas, mientras que en Canna glauca son generalmente amarillas.',
+
+    fruit: 'El fruto es una cápsula con pequeñas protuberancias superficiales. Contiene semillas esféricas, lisas, duras y de color oscuro.',
+
+    uses: 'Las achiras poseen antecedentes de aprovechamiento ornamental, medicinal, tintóreo y para la obtención de almidón de sus rizomas. Estos usos tradicionales no constituyen recomendaciones de consumo ni de tratamiento medicinal.',
+
+    culture: 'Las achiras también forman parte de las leyendas y tradiciones populares. Doña Amanda, propietaria de un campo lindero a la Reserva Chocancharava, comparte con Guardianes del Espinal la leyenda de las achiras y otros recuerdos familiares mediante un testimonio oral autorizado.',
+
+    ecology: 'Como integrantes de la flora nativa, las achiras contribuyen a la diversidad vegetal de los ambientes donde crecen. Sus flores pueden ofrecer recursos a los animales polinizadores.',
+
+    didYouKnow: 'Aunque ambas especies reciben el nombre popular de achira o achera, podemos diferenciarlas observando la forma de sus hojas y el color de sus flores.',
+
+    challengePrimary: 'Dibujá las dos especies de achira, prestando atención a la forma de sus hojas y al color de sus flores. Preguntales a tus familiares si conocen alguna leyenda sobre las plantas nativas.',
+
+    challengeSecondary: 'Compará las características botánicas de Canna indica y Canna glauca. Elaborá una clave sencilla para diferenciarlas y reflexioná sobre la importancia de conservar los saberes transmitidos oralmente por nuestra comunidad.',
+
+    sources: [
+      ['Flora de la Provincia de Córdoba - Tomo II, págs. 771 a 774 - Editorial UNC', 'https://editorial.unc.edu.ar/'],
+      ['Flora Argentina - Instituto de Botánica Darwinion', 'https://www.floraargentina.edu.ar/'],
+      ['Plants of the World Online - Royal Botanic Gardens, Kew', 'https://powo.science.kew.org/']
+    ]
+  }
+];
