@@ -1017,6 +1017,91 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
 
     </section>
     ` : ''}
+   ${p.id === 'achiras' ? `
+  <section class="detail-section">
+    <h3>No todas las achiras son iguales</h3>
+
+    <p>En la provincia de Córdoba viven dos especies del género Canna. Aunque ambas reciben el nombre popular de achira o achera, podemos diferenciarlas principalmente por la forma de sus hojas y el color de sus flores.</p>
+
+    <h4>1. Porte y aspecto general</h4>
+
+    <div class="quick-photo-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));">
+      <article class="fact">
+        <h4>Achira</h4>
+        <p><em>Canna indica L.</em></p>
+        <p>Fotografía pendiente.</p>
+        <p>Hierba perenne de tallos erectos, rizomas subterráneos y hojas anchas.</p>
+      </article>
+
+      <article class="fact">
+        <h4>Achira amarilla</h4>
+        <p><em>Canna glauca L.</em></p>
+        <p>Fotografía pendiente.</p>
+        <p>Hierba vigorosa que puede alcanzar los 2 metros de altura, con hojas alargadas.</p>
+      </article>
+    </div>
+
+    <h4>2. Hojas</h4>
+
+    <div class="quick-photo-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));">
+      <article class="fact">
+        <h4>Achira</h4>
+        <p>Fotografía pendiente.</p>
+        <p>Hojas anchas y ovaladas, entre 2 y 4 veces más largas que anchas, con base redondeada.</p>
+      </article>
+
+      <article class="fact">
+        <h4>Achira amarilla</h4>
+        <p>Fotografía pendiente.</p>
+        <p>Hojas angostas y alargadas, hasta 10 veces más largas que anchas, de color verde glauco.</p>
+      </article>
+    </div>
+
+    <h4>3. Flores</h4>
+
+    <div class="quick-photo-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));">
+      <article class="fact">
+        <h4>Achira</h4>
+        <p>Fotografía pendiente.</p>
+        <p>Flores rojas, anaranjadas o rosadas.</p>
+      </article>
+
+      <article class="fact">
+        <h4>Achira amarilla</h4>
+        <p>Fotografía pendiente.</p>
+        <p>Flores generalmente amarillas.</p>
+      </article>
+    </div>
+
+    <h4>4. Frutos y semillas</h4>
+
+    <div class="quick-photo-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));">
+      <article class="fact">
+        <h4>Achira</h4>
+        <p>Fotografía pendiente.</p>
+        <p>Fruto en cápsula con semillas duras, esféricas y oscuras.</p>
+      </article>
+
+      <article class="fact">
+        <h4>Achira amarilla</h4>
+        <p>Fotografía pendiente.</p>
+        <p>Cápsula alargada de 3 a 4 cm de longitud, con semillas esféricas, negras o marrón oscuro.</p>
+      </article>
+    </div>
+
+    <h4>¿Cómo podemos diferenciarlas?</h4>
+
+    <p>Observá principalmente la forma de las hojas y el color de las flores. Utilizá ambos caracteres para identificar cada especie.</p>
+
+    <p><strong>Actividad para primaria:</strong> Dibujá las dos achiras y destacá sus diferencias.</p>
+
+    <p><strong>Actividad para secundaria:</strong> Elaborá una clave de identificación utilizando la forma de las hojas y el color de las flores.</p>
+
+    <p class="editorial-note"><strong>Fuente científica:</strong> Flora de la Provincia de Córdoba, Tomo II, páginas 771 a 774. Familia Cannaceae, género Canna.</p>
+
+    <p class="editorial-note">Las fotografías comparativas se incorporarán una vez verificadas su identidad botánica, autoría y autorización de publicación.</p>
+  </section>
+` : ''}
    ${['espinillo', 'tusca', 'espinillo-bravo'].includes(p.id) ? `
       <section class="detail-section">
         <h3>No todos los espinillos son iguales</h3>
