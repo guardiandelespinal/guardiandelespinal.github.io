@@ -83,7 +83,38 @@ function sourceLinks(p) {
 
 // Contenido específico de las fichas rápidas.
 const quickDetails = {
- 'espinillo-bravo': {
+'achiras': {
+    hero: 'achiras-planta.jpg',
+    heroAlt: 'Achiras nativas de Córdoba',
+    photos: [
+      {
+        image: 'achira-indica-hojas.jpg',
+        alt: 'Hojas de Canna indica',
+        title: 'Hojas de la achira',
+        description: 'Hojas anchas y ovaladas, generalmente entre dos y cuatro veces más largas que anchas.'
+      },
+      {
+        image: 'achira-indica-flores.jpg',
+        alt: 'Flores de Canna indica',
+        title: 'Flores de la achira',
+        description: 'Flores vistosas de color rojo, anaranjado o rosado.'
+      },
+      {
+        image: 'achira-glauca-hojas.jpg',
+        alt: 'Hojas de Canna glauca',
+        title: 'Hojas de la achira amarilla',
+        description: 'Hojas angostas y alargadas, de color verde glauco.'
+      },
+      {
+        image: 'achira-glauca-flores.jpg',
+        alt: 'Flores de Canna glauca',
+        title: 'Flores de la achira amarilla',
+        description: 'Flores generalmente amarillas que permiten distinguirla de Canna indica junto con la forma de sus hojas.'
+      }
+    ],
+    didYouKnow: 'En Córdoba viven dos especies de achiras. Ambas poseen rizomas subterráneos y comparten el mismo nombre popular. También forman parte de las leyendas y tradiciones de nuestra comunidad.'
+  },
+   'espinillo-bravo': {
     hero: 'espinillo-bravo-arbol.jpg',
     heroAlt: 'Espinillo bravo (Vachellia astringens)',
     photos: [
