@@ -10,7 +10,7 @@ const byId = id => plants.find(p => p.id === id);
 
 // Fotografías publicadas en la raíz del repositorio.
 const plantPhotos = {
-   'achiras': 'achiras-planta.jpg',
+   'achiras': 'achira-indica-planta.webp.jpg',
    'tusca': 'tusca-arbol.jpg',
    'lagana-de-perro': 'lagana-de-perro-planta.jpg',
   'quebracho-blanco': 'quebracho-blanco-arbol.jpg',
@@ -29,7 +29,7 @@ const plantPhotos = {
   'peperina': 'Peperina_Minthostachys_verticillata.jpg',
   'tabaquillo': 'Polylepis_Australis.jpg',
   'moradillo': 'moradillo-planta.jpg',
-    'espinillo-bravo': 'espinillo-bravo-arbol.jpg'
+ 'espinillo-bravo': 'espinillo-bravo-arbol.jpg'
 };
 
 const photoMarkup = (p, detail = false) => {
@@ -84,29 +84,29 @@ function sourceLinks(p) {
 // Contenido específico de las fichas rápidas.
 const quickDetails = {
 'achiras': {
-    hero: 'achiras-planta.jpg',
+    hero: 'achira-indica-planta.webp.jpg',
     heroAlt: 'Achiras nativas de Córdoba',
     photos: [
       {
-        image: 'achira-indica-hojas.jpg',
+        image: 'achira-indica-hojas.webp.jpg',
         alt: 'Hojas de Canna indica',
         title: 'Hojas de la achira',
         description: 'Hojas anchas y ovaladas, generalmente entre dos y cuatro veces más largas que anchas.'
       },
       {
-        image: 'achira-indica-flores.jpg',
+       image: 'achira-indica-flores.webp.jpg',
         alt: 'Flores de Canna indica',
         title: 'Flores de la achira',
         description: 'Flores vistosas de color rojo, anaranjado o rosado.'
       },
       {
-        image: 'achira-glauca-hojas.jpg',
+        image: 'achira-glauca-hojas.webp.jpg',
         alt: 'Hojas de Canna glauca',
         title: 'Hojas de la achira amarilla',
         description: 'Hojas angostas y alargadas, de color verde glauco.'
       },
       {
-        image: 'achira-glauca-flores.jpg',
+       image: 'achira-glauca-flores.webp.jpg',
         alt: 'Flores de Canna glauca',
         title: 'Flores de la achira amarilla',
         description: 'Flores generalmente amarillas que permiten distinguirla de Canna indica junto con la forma de sus hojas.'
@@ -1029,7 +1029,10 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
       <article class="fact">
         <h4>Achira</h4>
         <p><em>Canna indica L.</em></p>
-        <p>Fotografía pendiente.</p>
+     <img src="achira-indica-planta.webp.jpg"
+     alt="Porte general de Canna indica"
+     loading="lazy"
+     style="width:100%;border-radius:10px;">
         <p>Hierba perenne de tallos erectos, rizomas subterráneos y hojas anchas.</p>
       </article>
 
@@ -1046,13 +1049,13 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
     <div class="quick-photo-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));">
       <article class="fact">
         <h4>Achira</h4>
-        <p>Fotografía pendiente.</p>
+      <img src="achira-indica-hojas.webp.jpg" alt="Hojas anchas y ovaladas de Canna indica" loading="lazy" style="width:100%;border-radius:10px;">
         <p>Hojas anchas y ovaladas, entre 2 y 4 veces más largas que anchas, con base redondeada.</p>
       </article>
 
       <article class="fact">
         <h4>Achira amarilla</h4>
-        <p>Fotografía pendiente.</p>
+      <img src="achira-glauca-hojas.webp.jpg" alt="Hojas angostas y alargadas de Canna glauca" loading="lazy" style="width:100%;border-radius:10px;">
         <p>Hojas angostas y alargadas, hasta 10 veces más largas que anchas, de color verde glauco.</p>
       </article>
     </div>
@@ -1062,13 +1065,13 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
     <div class="quick-photo-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));">
       <article class="fact">
         <h4>Achira</h4>
-        <p>Fotografía pendiente.</p>
+       <img src="achira-indica-flores.webp.jpg" alt="Flores rojas de Canna indica" loading="lazy" style="width:100%;border-radius:10px;">
         <p>Flores rojas, anaranjadas o rosadas.</p>
       </article>
 
       <article class="fact">
         <h4>Achira amarilla</h4>
-        <p>Fotografía pendiente.</p>
+        <img src="achira-glauca-flores.webp.jpg" alt="Flores amarillas de Canna glauca" loading="lazy" style="width:100%;border-radius:10px;">
         <p>Flores generalmente amarillas.</p>
       </article>
     </div>
@@ -1078,7 +1081,7 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
     <div class="quick-photo-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));">
       <article class="fact">
         <h4>Achira</h4>
-        <p>Fotografía pendiente.</p>
+        <img src="achira-indica-frutos.webp.jpg" alt="Frutos de Canna indica" loading="lazy" style="width:100%;border-radius:10px;">
         <p>Fruto en cápsula con semillas duras, esféricas y oscuras.</p>
       </article>
 
@@ -1099,7 +1102,15 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
 
     <p class="editorial-note"><strong>Fuente científica:</strong> Flora de la Provincia de Córdoba, Tomo II, páginas 771 a 774. Familia Cannaceae, género Canna.</p>
 
-    <p class="editorial-note">Las fotografías comparativas se incorporarán una vez verificadas su identidad botánica, autoría y autorización de publicación.</p>
+   <h4>Créditos fotográficos</h4>
+<ul>
+  <li>Achira, planta y flores: <a href="https://www.saatpilot.de/" target="_blank" rel="noopener">Steffen Bauer</a> — <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+  <li>Achira, hoja: <a href="https://commons.wikimedia.org/wiki/File:Hoja_de_Canna_indica.JPG">Petruss</a> — <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</li>
+  <li>Achira, fruto: <a href="https://commons.wikimedia.org/wiki/File:Canna_indica_-_Liliopsida.jpg">JohannaFar</a> — <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+  <li>Achira amarilla, hojas: <a href="https://commons.wikimedia.org/wiki/File:Starr_071024-0184_Canna_glauca.jpg">Forest &amp; Kim Starr</a> — <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</li>
+  <li>Achira amarilla, flores: <a href="https://commons.wikimedia.org/wiki/File:Canna_glauca_01.jpg">Fan Wen</a> — <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+</ul>
+<p class="editorial-note">Fuente de las fotografías: Wikimedia Commons. Imágenes preparadas para su publicación digital. La fotografía del fruto de la achira amarilla queda pendiente.</p>
   </section>
 ` : ''}
    ${p.id === 'achiras' ? `
