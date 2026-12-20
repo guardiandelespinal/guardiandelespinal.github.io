@@ -1141,7 +1141,80 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
       <source src="dona-amanda-achira.mp3" type="audio/mpeg">
       Tu navegador no permite reproducir este audio.
     </audio>
+<details style="margin:20px 0;padding:16px;background:#eef2e6;border-radius:12px;">
 
+  <summary style="cursor:pointer;font-weight:bold;color:#294d35;">
+    Leer el testimonio completo de doña Amanda
+  </summary>
+
+  <p class="editorial-note">
+    Testimonio de tradición oral. Transcripción realizada a partir de la grabación original, con correcciones de reconocimiento de voz y ajustes de puntuación para facilitar su lectura. Los fragmentos dudosos se indican entre corchetes.
+  </p>
+
+  <h4>La leyenda de las achiras</h4>
+
+  <p>Y la historia de las Achiras, del pueblo de Achiras, esa también me la contó mi mamá. Y dice que era una tribu esa. Esa era una tribu, igual que el palmar que hay para allá yendo para Villa Dolores, también era una tribu.</p>
+
+  <p>Entonces dice que, bueno, cuando vinieron los españoles, ¿viste que ellos agarraban todo de prepo nomás? No pedían nada con buenos modales porque, como ellos eran más y más fuertes, entonces lo hacían así.</p>
+
+  <p>Entonces dice que él le pidió al dios de ellos que los transformara en una planta. Y bueno, y así los transformaron a todos en las achiras.</p>
+
+  <p>Llegaron ahí, [fragmento dudoso], la cantidad de plantas que había, pero que no había gente. Entonces eso fue que la gente se había transformado, que el Tupá, le decían ellos al dios, entonces que el Tupá los había transformado en planta.</p>
+
+  <p>Así que los colonos se quedaron sin nada. Y ahí, la parte de las Achiras, no pudieron sacar nada, ni su riqueza ni nada, porque la gente se había transformado toda en planta. Así que no hallaron nada.</p>
+
+  <h4>La leyenda del palmar</h4>
+
+  <p>Igual que allá, dice, en el palmar. Fijate que cuando vas, las ves, el palmar de allá yendo para Villa Dolores. Siempre ves uno más alto, uno más bajo y uno más bajito. El padre, la madre y el hijo, a veces dos, tres, uno y así.</p>
+
+  <p>Eso también dice que ellos también le pidieron a Tupá que los transformara en planta porque no querían ser dominados por otra persona. Que no fueran ellos mismos, porque ellos se habían criado ahí, habían vivido ahí toda su vida. No querían que los sacaran.</p>
+
+  <p>Y bueno, se quedaron así, en palmar. [Fragmento dudoso]. Tupá los transformó a todos en palmar y ahí quedaron.</p>
+
+  <p>A mí me encanta cuando voy a Villa Dolores mirar. Lo miro hasta cuando ya el colectivo no me deja ver más. Me encanta.</p>
+
+  <h4>Las historias de mi mamá</h4>
+
+  <p>Sí, esas son todas historias que contaba mi mamá. Ella nos contaba a nosotros todo eso. También hay historia de la... ¿cómo se llama? Bueno, ahora no me va a salir, cuando me salga te digo, de la urraca, todo eso. Tengo muchas historias.</p>
+
+  <p>Sí, que me contaba mi mamá. [Fragmento dudoso]. Me acuerdo que nos sabía dar mazamorra en una taza. Y se sentaba y nosotros ahí calladitos, viste, todos esperando. Esperábamos que ella nos contara a nosotros.</p>
+
+  <p>[Fragmento dudoso]. Bueno, van a comer y yo les voy a contar una historia. Y así contaba ella la historia mientras nosotros comíamos la mazamorra.</p>
+
+  <p>Era viva para que no dejáramos la mazamorra. Ahora me doy cuenta, después de grande me doy cuenta. Como claro, había veces [fragmento dudoso], viste, entonces nos hacía comer la mazamorra sí o sí, con tal de escuchar los cuentos de ella.</p>
+
+  <p>Mirá si era viva mi mamá. Recién ahora me doy cuenta. Medio tarde ya, porque la vieja no está para reprocharle. Pero a mi vieja nada, nada le habría que reprocharle. Porque fue el ejemplo para mí. El ejemplo más vivo de toda mi vida fue mi madre.</p>
+
+  <h4>Los recuerdos de mi abuela María</h4>
+
+  <p>Mi madre y mi abuela María, que era tan mala. Malísima mi abuela María. Era, era, era india mi abuela María. Esa mujer sí que era mala.</p>
+
+  <p>Me acuerdo que se hacía los zapatos ella con palos, viste, que cortaba y los empezaba a limar y se los ponía en el pie. Seguía, viste, seguía raspando, seguía raspando. Después le cruzaba un cuero de vaca delante y quedaban así como chancletas.</p>
+
+  <p>Guarda que vos las fueras a patear o que no hicieras lo que ella decía. [Fragmento dudoso]. Ese zueco volaba y allá, a la nuca te lo metía. O en las costillas, en cualquier lado.</p>
+
+  <p>No, no sabés lo que era la abuela María. Malísima la abuela María. Malísima. Vos no te imaginás lo que era mi abuela.</p>
+
+  <p>Y murió de vieja, vieja. Y no podía morir. Porque ella estaba tan vieja y el corazón como nuevo. Como nuevo.</p>
+
+  <p>¿Sabés qué hacía mi abuela María? Ella agarraba un bife, lo salaba y lo tiraba a la ceniza, vuelta y vuelta. Lo sacudía un poco, lo ponía en el pan y se lo comía.</p>
+
+  <p>Esa era. Porque como ella era india, comía como los indios. Y hacía las tortas y las tiraba arriba de las brasas, las daba vuelta para allá, las daba vuelta para acá.</p>
+
+  <p>Y así, las sacaba de ahí, las sacudía y nos daba un poco a cada uno. Que eran unas tortas tan ricas, que no dejábamos nada nosotros.</p>
+
+  <p>Ella decía que nosotros éramos como los buitres, no dejábamos nada. Nos comíamos todo. [Fragmento dudoso].</p>
+
+  <blockquote style="border-left:4px solid #789568;padding:12px 18px;margin:20px 0;font-style:italic;">
+    Por eso no sé, a mí me encanta tanto el campo, las cosas. Porque desde chica ella me estuvo diciendo todo. Todo me estuvo enseñando.
+  </blockquote>
+
+  <p class="editorial-note">
+    Relato de doña Amanda, publicado con su autorización.
+    Guardianes del Espinal — Memorias de nuestra tierra.
+  </p>
+
+</details>
     <p>En este testimonio podrás escuchar las leyendas de las achiras y del palmar, los recuerdos de su infancia, las historias de su madre y las enseñanzas de su abuela María sobre la vida en el campo.</p>
 
     <h4>Saberes que pasan de generación en generación</h4>
