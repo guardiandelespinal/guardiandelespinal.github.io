@@ -1101,7 +1101,27 @@ Los créditos fotográficos se encuentran en las fichas botánicas de cada espec
     <p><strong>Actividad para secundaria:</strong> Elaborá una clave de identificación utilizando la forma de las hojas y el color de las flores.</p>
 
     <p class="editorial-note"><strong>Fuente científica:</strong> Flora de la Provincia de Córdoba, Tomo II, páginas 771 a 774. Familia Cannaceae, género Canna.</p>
+<h4>No todas las achiras tienen hojas verdes</h4>
 
+<p>La achira (Canna indica) puede presentar hojas verdes,
+bronceadas o purpúreas. El color del follaje no es suficiente
+para identificar una especie, ya que también existen
+variedades e híbridos ornamentales con estas características.</p>
+
+<figure style="text-align:center;">
+  <img src="achira-indica-hojas-purpureas.webp"
+       alt="Achira con flores rojas y hojas purpúreas"
+       loading="lazy"
+       style="width:100%;max-width:350px;border-radius:10px;">
+  <figcaption>
+    Ejemplar cultivado de Canna indica con follaje purpúreo.
+    Fotografía: <a href="https://commons.wikimedia.org/wiki/File:Canna_indica_at_Coker_Arboretum_01.jpg">Hameltion</a> —
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+  </figcaption>
+</figure>
+
+<p class="editorial-note">Fotografía tomada en Estados Unidos.
+No constituye un registro de presencia en nuestra reserva.</p>
    <h4>Créditos fotográficos</h4>
 <ul>
   <li>Achira, planta y flores: <a href="https://www.saatpilot.de/" target="_blank" rel="noopener">Steffen Bauer</a> — <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
