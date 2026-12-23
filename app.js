@@ -1109,7 +1109,7 @@ para identificar una especie, ya que también existen
 variedades e híbridos ornamentales con estas características.</p>
 
 <figure style="text-align:center;">
-  <img src="achira-indica-hojas-purpureas.webp"
+ <img src="achira-indica-hojas-purpureas.webp.jpg"
        alt="Achira con flores rojas y hojas purpúreas"
        loading="lazy"
        style="width:100%;max-width:350px;border-radius:10px;">
